@@ -1,0 +1,86 @@
+{
+  "grid_size": "21x21",
+  "total_configurations": 441,
+  "invariant_agents": [
+    "safety",
+    "health",
+    "maintenance",
+    "nlu",
+    "anomaly",
+    "arbitration"
+  ],
+  "adjustable_agents": [
+    "security",
+    "privacy",
+    "energy",
+    "climate"
+  ],
+  "user_influence_factor": {
+    "safety": 0.0,
+    "health": 0.0,
+    "security": 0.4,
+    "privacy": 0.4,
+    "energy": 0.19999999999999996,
+    "climate": 0.19999999999999996,
+    "maintenance": 0.0,
+    "nlu": 0.0,
+    "anomaly": 0.0,
+    "arbitration": 0.0
+  },
+  "priority_ranges": {
+    "safety": {
+      "min": 1.0,
+      "max": 1.0
+    },
+    "health": {
+      "min": 0.9,
+      "max": 0.9
+    },
+    "security": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "privacy": {
+      "min": 0.5,
+      "max": 0.9
+    },
+    "energy": {
+      "min": 0.5,
+      "max": 0.7
+    },
+    "climate": {
+      "min": 0.4,
+      "max": 0.6
+    },
+    "maintenance": {
+      "min": 0.4,
+      "max": 0.4
+    },
+    "nlu": {
+      "min": 0.85,
+      "max": 0.85
+    },
+    "anomaly": {
+      "min": 0.88,
+      "max": 0.88
+    },
+    "arbitration": {
+      "min": 0.95,
+      "max": 0.95
+    }
+  },
+  "default_priorities": {
+    "safety": 1.0,
+    "health": 0.9,
+    "security": 0.8,
+    "privacy": 0.7,
+    "energy": 0.6,
+    "climate": 0.5,
+    "maintenance": 0.4,
+    "nlu": 0.85,
+    "anomaly": 0.88,
+    "arbitration": 0.95
+  },
+  "priority_std_at_defaults": 0.201,
+  "verdict": "PASS"
+}

@@ -1,0 +1,191 @@
+{
+  "devices": [
+    {
+      "id": "thermo-lr",
+      "device_type": "thermostat",
+      "room_id": "living_room",
+      "name": "Living Room Thermostat",
+      "properties": {
+        "current_temp": 23.5,
+        "target_temp": 22.0,
+        "mode": "auto",
+        "is_on": true
+      }
+    },
+    {
+      "id": "lock-front",
+      "device_type": "smart_lock",
+      "room_id": "entrance",
+      "name": "Front Door Lock",
+      "properties": {
+        "is_locked": true
+      }
+    },
+    {
+      "id": "lock-back",
+      "device_type": "smart_lock",
+      "room_id": "kitchen",
+      "name": "Back Door Lock",
+      "properties": {
+        "is_locked": true
+      }
+    },
+    {
+      "id": "light-lr",
+      "device_type": "smart_light",
+      "room_id": "living_room",
+      "name": "Living Room Light",
+      "properties": {
+        "is_on": true,
+        "brightness": 70
+      }
+    },
+    {
+      "id": "light-br",
+      "device_type": "smart_light",
+      "room_id": "bedroom",
+      "name": "Bedroom Light",
+      "properties": {
+        "is_on": false,
+        "brightness": 0
+      }
+    },
+    {
+      "id": "smoke-kitchen",
+      "device_type": "smoke_detector",
+      "room_id": "kitchen",
+      "name": "Kitchen Smoke Detector",
+      "properties": {
+        "smoke_level": 0.02,
+        "alarm_active": false
+      }
+    },
+    {
+      "id": "gas-kitchen",
+      "device_type": "co_detector",
+      "room_id": "kitchen",
+      "name": "Kitchen CO Detector",
+      "properties": {
+        "gas_level_ppm": 5,
+        "gas_type": "CO",
+        "alarm_active": false
+      }
+    },
+    {
+      "id": "motion-lr",
+      "device_type": "motion_sensor",
+      "room_id": "living_room",
+      "name": "Living Room Motion",
+      "properties": {
+        "motion_detected": true,
+        "last_motion": "recent"
+      }
+    },
+    {
+      "id": "motion-entrance",
+      "device_type": "motion_sensor",
+      "room_id": "entrance",
+      "name": "Entrance Motion",
+      "properties": {
+        "motion_detected": false,
+        "last_motion": "recent"
+      }
+    },
+    {
+      "id": "cam-entrance",
+      "device_type": "security_camera",
+      "room_id": "entrance",
+      "name": "Entrance Camera",
+      "properties": {
+        "is_recording": true,
+        "motion_detected": false
+      }
+    },
+    {
+      "id": "cam-lr",
+      "device_type": "security_camera",
+      "room_id": "living_room",
+      "name": "Living Room Camera",
+      "properties": {
+        "is_recording": true,
+        "motion_detected": true
+      }
+    },
+    {
+      "id": "plug-lr",
+      "device_type": "smart_plug",
+      "room_id": "living_room",
+      "name": "Living Room Plug",
+      "properties": {
+        "power_watts": 65.0,
+        "voltage": 220,
+        "is_on": true
+      }
+    },
+    {
+      "id": "plug-kitchen",
+      "device_type": "smart_plug",
+      "room_id": "kitchen",
+      "name": "Kitchen Plug",
+      "properties": {
+        "power_watts": 120.0,
+        "voltage": 220,
+        "is_on": true
+      }
+    },
+    {
+      "id": "hvac-main",
+      "device_type": "hvac_controller",
+      "room_id": "living_room",
+      "name": "Main HVAC",
+      "properties": {
+        "current_temp": 24.0,
+        "target_temp": 22.0,
+        "humidity": 55,
+        "mode": "cool",
+        "fan_speed": "auto",
+        "is_on": true
+      }
+    },
+    {
+      "id": "appliance-washer",
+      "device_type": "smart_washer",
+      "room_id": "kitchen",
+      "name": "Kitchen Washer",
+      "properties": {
+        "runtime_hours": 2100,
+        "status": "ok",
+        "is_on": true
+      }
+    },
+    {
+      "id": "appliance-fridge",
+      "device_type": "smart_refrigerator",
+      "room_id": "kitchen",
+      "name": "Kitchen Fridge",
+      "properties": {
+        "runtime_hours": 8500,
+        "status": "ok",
+        "is_on": true
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "id": "living_room",
+      "name": "Living Room"
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen"
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom"
+    },
+    {
+      "id": "entrance",
+      "name": "Entrance"
+    }
+  ]
+}

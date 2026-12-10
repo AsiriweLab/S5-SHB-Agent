@@ -1,0 +1,30 @@
+session folders found: 18 | expected: 18
+session                      blocks index link hash pow agent tx sig ok sig bad no sig anchors  rows row hash root ok root bad decisions dec diff texts text diff  result
+Error counts: index, link, hash, pow, sig bad, no sig, row hash, root bad, dec diff, text diff. A pass needs 0 in each.
+eval_p3_20flash_baseline         31     0    0    0   0      374    374       0      0       0     0        0       0        0       374        0   264         0  PASS
+eval_p3_20flash_threat           31     0    0    0   0      439    439       0      0       0     0        0       0        0       439        0   320         0  PASS
+eval_p3_25flash_baseline         31     0    0    0   0      143    143       0      0       0     0        0       0        0       143        0    74         0  PASS
+eval_p3_25flash_threat           31     0    0    0   0      170    170       0      0       0     0        0       0        0       170        0    84         0  PASS
+eval_p3_25flashlt_baseline       31     0    0    0   0      302    302       0      0       0     0        0       0        0       305        0   193         0  PASS
+eval_p3_25flashlt_threat         31     0    0    0   0      346    346       0      0       0     0        0       0        0       346        0   250         0  PASS
+eval_p3_25pro_baseline           31     0    0    0   0      132    132       0      0       0     0        0       0        0       132        0    46         0  PASS
+eval_p3_25pro_threat             31     0    0    0   0      216    216       0      0       0     0        0       0        0       216        0    87         0  PASS
+sysval_baseline_01               91     0    0    0   0      358    358       0      0      60   960        0      60        0       358        0   212         0  PASS
+sysval_baseline_02               91     0    0    0   0      392    392       0      0      60   960        0      60        0       392        0   259         0  PASS
+sysval_baseline_03               91     0    0    0   0      416    416       0      0      60   960        0      60        0       416        0   290         0  PASS
+sysval_baseline_04               91     0    0    0   0      392    392       0      0      60   960        0      60        0       392        0   278         0  PASS
+sysval_baseline_05               91     0    0    0   0      399    399       0      0      60   960        0      60        0       399        0   293         0  PASS
+sysval_threat_01                 91     0    0    0   0      418    418       0      0      60   960        0      60        0       418        0   281         0  PASS
+sysval_threat_02                 91     0    0    0   0      405    405       0      0      60   960        0      60        0       405        0   272         0  PASS
+sysval_threat_03                 91     0    0    0   0      401    401       0      0      60   960        0      60        0       401        0   277         0  PASS
+sysval_threat_04                 91     0    0    0   0      344    344       0      0      60   960        0      60        0       344        0   223         0  PASS
+sysval_threat_05                 91     0    0    0   0      391    391       0      0      60   960        0      60        0       391        0   292         0  PASS
+
+ledgers that pass every check: 18 of 18
+blocks checked: 1158
+agent signatures verified: 6038 of 6038 agent transactions
+telemetry rows hashed again: 9600
+anchor roots built again from the readings and matched on the ledger: 600 of 600
+anchor transactions without a signature, as the engine writes them: 600 of 600
+decision rows compared with the ledger: 6041 | differences: 0
+reasoning texts hashed again: 3995 | differences: 0 | ledger transactions without a stored text: 0

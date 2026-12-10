@@ -1,0 +1,12 @@
+{
+  "safety-agent-001": "gemini-2.5-flash-lite",
+  "health-agent-002": "gemini-2.5-flash-lite",
+  "security-agent-003": "gemini-2.5-flash-lite",
+  "privacy-agent-004": "gemini-2.5-flash-lite",
+  "energy-agent-005": "gemini-2.5-flash-lite",
+  "climate-agent-006": "gemini-2.5-flash-lite",
+  "maintenance-agent-007": "gemini-2.5-flash-lite",
+  "nlu-agent-008": "gemini-2.5-flash-lite",
+  "anomaly-agent-009": "gemini-2.0-flash",
+  "arbitration-agent-010": "gemini-2.5-flash-lite"
+}

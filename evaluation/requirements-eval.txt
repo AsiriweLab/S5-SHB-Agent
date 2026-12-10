@@ -1,0 +1,19 @@
+# Analysis packages for the evaluation folder.
+# These are the versions of our last run: Python 3.11.9 on Windows 11.
+#
+# Install the software first, then these pins:
+#   pip install -e .
+#   pip install -r evaluation/requirements-eval.txt
+#
+# With these versions and the Times New Roman font, the regenerated figure
+# files have the same drawing content as the figures in the article.
+# Other versions may run and can draw small differences.
+# matplotlib older than 3.9 does not work. The notebooks pass tick_labels= to boxplot.
+matplotlib==3.10.8
+numpy==2.4.2
+pandas==3.0.1
+scipy==1.17.1
+nbconvert==7.17.0
+nbclient==0.10.4
+nbformat==5.10.4
+ipykernel==7.2.0

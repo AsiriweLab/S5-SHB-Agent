@@ -1,0 +1,36 @@
+{
+  "sessions": 10,
+  "v1_telemetry_pipeline": {
+    "anchor_coverage_mean": 100.0,
+    "anchor_coverage_ci": {
+      "mean": 100.0,
+      "std": 0.0,
+      "ci_low": 100.0,
+      "ci_high": 100.0,
+      "n": 10,
+      "margin": 0.0
+    },
+    "block_linkage_mean": 100.0,
+    "block_linkage_ci": {
+      "mean": 100.0,
+      "std": 0.0,
+      "ci_low": 100.0,
+      "ci_high": 100.0,
+      "n": 10,
+      "margin": 0.0
+    }
+  },
+  "v2_blockchain_integrity": {
+    "all_chains_valid": true,
+    "merkle_pass_rate": 100.0,
+    "merkle_total": 600
+  },
+  "v3_decision_quality": {
+    "total_decisions": 3916,
+    "baseline_dar_mean": 100.0,
+    "threat_dar_mean": 100.0
+  },
+  "v4_performance": {
+    "total_blocks": 910
+  }
+}

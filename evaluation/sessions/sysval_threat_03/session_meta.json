@@ -1,0 +1,10 @@
+{
+  "created": 1772284594.7575278,
+  "created_iso": "2026-02-28T22:16:34.757528",
+  "last_run": 1772285309.8153923,
+  "last_run_iso": "2026-02-28T22:28:29.815396",
+  "poc_version": "POC10",
+  "blocks": 91,
+  "scenarios_run": 0,
+  "device_mode": "simulation"
+}

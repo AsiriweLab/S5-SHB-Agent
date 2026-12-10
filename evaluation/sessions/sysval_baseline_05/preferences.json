@@ -1,0 +1,25 @@
+{
+  "preferred_temp": 22.0,
+  "preferred_brightness": 80,
+  "quiet_hours_start": "23:00",
+  "quiet_hours_end": "07:00",
+  "voice_responses": false,
+  "tts_voice": "neutral",
+  "alert_severity_filter": "warnings",
+  "daily_report": false,
+  "comfort_vs_energy": 0.5,
+  "security_vs_privacy": 0.5,
+  "anomaly_sensitivity": "medium",
+  "automation_level": "auto",
+  "confirmation_mode": "never",
+  "arbitration_mode": "ai",
+  "anomaly_train_cycles": 3,
+  "agent_device_overrides": {},
+  "api_budget_monthly": 20.0,
+  "allowed_providers": [
+    "google",
+    "anthropic",
+    "openai",
+    "ollama"
+  ]
+}

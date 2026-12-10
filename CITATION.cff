@@ -20,8 +20,8 @@ authors:
     given-names: Vishmika
     affiliation: KD University
 title: "S5-SHB Agent: Society 5.0 enabled Multi-model Agentic Blockchain Framework for Smart Home"
-version: 1.0.0
-date-released: 2026-03-04
+version: 0.1.1
+date-released: 2026-12-10
 url: "https://github.com/AsiriweLab/S5-SHB-Agent"
 keywords:
   - smart-home

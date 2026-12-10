@@ -1,0 +1,5 @@
+model,display_name,baseline_decisions,threat_decisions,baseline_dar,threat_dar,baseline_confidence,threat_confidence,baseline_conflicts,threat_conflicts
+gemini-2.5-pro,Gemini 2.5 Pro,132,216,1.0,1.0,0.8231060606060606,0.8300925925925925,0,0
+gemini-2.5-flash,Gemini 2.5 Flash,143,170,1.0,1.0,0.8462237762237763,0.836764705882353,0,0
+gemini-2.0-flash,Gemini 2.0 Flash,374,439,1.0,1.0,0.7620855614973262,0.6961731207289293,0,0
+gemini-2.5-flash-lite,Gemini 2.5 Flash Lite,305,346,0.9901639344262295,1.0,0.8537377049180327,0.8685260115606936,0,0

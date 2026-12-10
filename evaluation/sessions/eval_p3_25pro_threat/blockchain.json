@@ -1,0 +1,3848 @@
+{
+  "difficulty": 2,
+  "adaptive_difficulty": {
+    "enabled": true,
+    "base_difficulty": 2,
+    "current_difficulty": 2,
+    "min_difficulty": 1,
+    "max_difficulty": 4,
+    "tx_volume_low": 3,
+    "tx_volume_high": 10,
+    "adjustment_window": 3,
+    "block_history": [
+      {
+        "block_index": 0,
+        "tx_count": 0,
+        "mining_time_ms": 1.0001659393310547
+      },
+      {
+        "block_index": 1,
+        "tx_count": 4,
+        "mining_time_ms": 24.217605590820312
+      },
+      {
+        "block_index": 2,
+        "tx_count": 4,
+        "mining_time_ms": 332.3965072631836
+      },
+      {
+        "block_index": 3,
+        "tx_count": 6,
+        "mining_time_ms": 2590.76189994812
+      },
+      {
+        "block_index": 4,
+        "tx_count": 6,
+        "mining_time_ms": 167.7987575531006
+      },
+      {
+        "block_index": 5,
+        "tx_count": 6,
+        "mining_time_ms": 5.999326705932617
+      },
+      {
+        "block_index": 6,
+        "tx_count": 6,
+        "mining_time_ms": 2.003192901611328
+      },
+      {
+        "block_index": 7,
+        "tx_count": 6,
+        "mining_time_ms": 7.998943328857422
+      },
+      {
+        "block_index": 8,
+        "tx_count": 6,
+        "mining_time_ms": 7.998466491699219
+      },
+      {
+        "block_index": 9,
+        "tx_count": 6,
+        "mining_time_ms": 1.0004043579101562
+      },
+      {
+        "block_index": 10,
+        "tx_count": 6,
+        "mining_time_ms": 0.0
+      },
+      {
+        "block_index": 11,
+        "tx_count": 6,
+        "mining_time_ms": 9.272336959838867
+      },
+      {
+        "block_index": 12,
+        "tx_count": 6,
+        "mining_time_ms": 6.001710891723633
+      },
+      {
+        "block_index": 13,
+        "tx_count": 6,
+        "mining_time_ms": 0.0
+      },
+      {
+        "block_index": 14,
+        "tx_count": 6,
+        "mining_time_ms": 10.658740997314453
+      },
+      {
+        "block_index": 15,
+        "tx_count": 7,
+        "mining_time_ms": 11.301279067993164
+      },
+      {
+        "block_index": 16,
+        "tx_count": 6,
+        "mining_time_ms": 1.7285346984863281
+      },
+      {
+        "block_index": 17,
+        "tx_count": 10,
+        "mining_time_ms": 2.999544143676758
+      },
+      {
+        "block_index": 18,
+        "tx_count": 9,
+        "mining_time_ms": 0.0
+      },
+      {
+        "block_index": 19,
+        "tx_count": 10,
+        "mining_time_ms": 0.9977817535400391
+      },
+      {
+        "block_index": 20,
+        "tx_count": 9,
+        "mining_time_ms": 11.999845504760742
+      },
+      {
+        "block_index": 21,
+        "tx_count": 9,
+        "mining_time_ms": 6.494045257568359
+      },
+      {
+        "block_index": 22,
+        "tx_count": 9,
+        "mining_time_ms": 1.007080078125
+      },
+      {
+        "block_index": 23,
+        "tx_count": 9,
+        "mining_time_ms": 0.0
+      },
+      {
+        "block_index": 24,
+        "tx_count": 9,
+        "mining_time_ms": 32.080888748168945
+      },
+      {
+        "block_index": 25,
+        "tx_count": 8,
+        "mining_time_ms": 3.9985179901123047
+      },
+      {
+        "block_index": 26,
+        "tx_count": 8,
+        "mining_time_ms": 15.530824661254883
+      },
+      {
+        "block_index": 27,
+        "tx_count": 9,
+        "mining_time_ms": 20.51711082458496
+      },
+      {
+        "block_index": 28,
+        "tx_count": 8,
+        "mining_time_ms": 33.34927558898926
+      },
+      {
+        "block_index": 29,
+        "tx_count": 8,
+        "mining_time_ms": 11.990785598754883
+      },
+      {
+        "block_index": 30,
+        "tx_count": 8,
+        "mining_time_ms": 25.70199966430664
+      }
+    ],
+    "adjustment_log": [
+      {
+        "block_index": 0,
+        "timestamp": 1772327224.6019056,
+        "old_difficulty": 2,
+        "new_difficulty": 3,
+        "reason": "low_volume",
+        "tx_count": 0,
+        "mining_time_ms": 1.0001659393310547
+      },
+      {
+        "block_index": 1,
+        "timestamp": 1772327291.7389948,
+        "old_difficulty": 3,
+        "new_difficulty": 4,
+        "reason": "low_volume",
+        "tx_count": 4,
+        "mining_time_ms": 24.217605590820312
+      },
+      {
+        "block_index": 2,
+        "timestamp": 1772327360.1274185,
+        "old_difficulty": 4,
+        "new_difficulty": 4,
+        "reason": "low_volume",
+        "tx_count": 4,
+        "mining_time_ms": 332.3965072631836
+      },
+      {
+        "block_index": 3,
+        "timestamp": 1772327465.4090116,
+        "old_difficulty": 4,
+        "new_difficulty": 3,
+        "reason": "normal_decrease",
+        "tx_count": 6,
+        "mining_time_ms": 2590.76189994812
+      },
+      {
+        "block_index": 4,
+        "timestamp": 1772327560.436644,
+        "old_difficulty": 3,
+        "new_difficulty": 2,
+        "reason": "normal_decrease",
+        "tx_count": 6,
+        "mining_time_ms": 167.7987575531006
+      },
+      {
+        "block_index": 5,
+        "timestamp": 1772327622.6025965,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 6,
+        "mining_time_ms": 5.999326705932617
+      },
+      {
+        "block_index": 6,
+        "timestamp": 1772327711.2944677,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 6,
+        "mining_time_ms": 2.003192901611328
+      },
+      {
+        "block_index": 7,
+        "timestamp": 1772327767.882598,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 6,
+        "mining_time_ms": 7.998943328857422
+      },
+      {
+        "block_index": 8,
+        "timestamp": 1772327854.5000923,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 6,
+        "mining_time_ms": 7.998466491699219
+      },
+      {
+        "block_index": 9,
+        "timestamp": 1772327907.99282,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 6,
+        "mining_time_ms": 1.0004043579101562
+      },
+      {
+        "block_index": 10,
+        "timestamp": 1772327962.9292138,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 6,
+        "mining_time_ms": 0.0
+      },
+      {
+        "block_index": 11,
+        "timestamp": 1772328020.1971195,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 6,
+        "mining_time_ms": 9.272336959838867
+      },
+      {
+        "block_index": 12,
+        "timestamp": 1772328106.665753,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 6,
+        "mining_time_ms": 6.001710891723633
+      },
+      {
+        "block_index": 13,
+        "timestamp": 1772328197.4013126,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 6,
+        "mining_time_ms": 0.0
+      },
+      {
+        "block_index": 14,
+        "timestamp": 1772328259.2661424,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 6,
+        "mining_time_ms": 10.658740997314453
+      },
+      {
+        "block_index": 15,
+        "timestamp": 1772328334.0874083,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 7,
+        "mining_time_ms": 11.301279067993164
+      },
+      {
+        "block_index": 16,
+        "timestamp": 1772328420.0705216,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 6,
+        "mining_time_ms": 1.7285346984863281
+      },
+      {
+        "block_index": 17,
+        "timestamp": 1772328518.494495,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 10,
+        "mining_time_ms": 2.999544143676758
+      },
+      {
+        "block_index": 18,
+        "timestamp": 1772328629.0696952,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 9,
+        "mining_time_ms": 0.0
+      },
+      {
+        "block_index": 19,
+        "timestamp": 1772328748.4535167,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 10,
+        "mining_time_ms": 0.9977817535400391
+      },
+      {
+        "block_index": 20,
+        "timestamp": 1772328809.6685941,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 9,
+        "mining_time_ms": 11.999845504760742
+      },
+      {
+        "block_index": 21,
+        "timestamp": 1772328897.948001,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 9,
+        "mining_time_ms": 6.494045257568359
+      },
+      {
+        "block_index": 22,
+        "timestamp": 1772328966.5849197,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 9,
+        "mining_time_ms": 1.007080078125
+      },
+      {
+        "block_index": 23,
+        "timestamp": 1772329058.6771474,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 9,
+        "mining_time_ms": 0.0
+      },
+      {
+        "block_index": 24,
+        "timestamp": 1772329175.5047812,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 9,
+        "mining_time_ms": 32.080888748168945
+      },
+      {
+        "block_index": 25,
+        "timestamp": 1772329263.474457,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 8,
+        "mining_time_ms": 3.9985179901123047
+      },
+      {
+        "block_index": 26,
+        "timestamp": 1772329357.0350578,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 8,
+        "mining_time_ms": 15.530824661254883
+      },
+      {
+        "block_index": 27,
+        "timestamp": 1772329443.350985,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 9,
+        "mining_time_ms": 20.51711082458496
+      },
+      {
+        "block_index": 28,
+        "timestamp": 1772329515.9518616,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 8,
+        "mining_time_ms": 33.34927558898926
+      },
+      {
+        "block_index": 29,
+        "timestamp": 1772329616.4369986,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 8,
+        "mining_time_ms": 11.990785598754883
+      },
+      {
+        "block_index": 30,
+        "timestamp": 1772329685.0889945,
+        "old_difficulty": 2,
+        "new_difficulty": 2,
+        "reason": "normal",
+        "tx_count": 8,
+        "mining_time_ms": 25.70199966430664
+      }
+    ]
+  },
+  "chain": [
+    {
+      "index": 0,
+      "hash": "00bfcf8342f7d94b120d43c88c33c7fecf8618227720bc762679384bb37be9f6",
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "nonce": 233,
+      "timestamp": 1772327224.5999072,
+      "transactions": [],
+      "difficulty_used": 2
+    },
+    {
+      "index": 1,
+      "hash": "000e16f8c0e615d21366a99891fb05760ca59209ff1950ecc994894b003c9057",
+      "previous_hash": "00bfcf8342f7d94b120d43c88c33c7fecf8618227720bc762679384bb37be9f6",
+      "nonce": 493,
+      "timestamp": 1772327291.7147772,
+      "transactions": [
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "df97e955df11def2fb454f51c7e298869867b5381d3f4075a5ba29bdcdb6a668",
+          "signature": "10c88aa8f3131733cf70814159bdba84ed4139b7f2f8522b8376ed151ef54b3bcfa1987c7e99bc7d777d9225e4b905533bd19acc1e2162c28c6de82f84c04506",
+          "tx_type": "agent_action",
+          "timestamp": 1772327259.5482633
+        },
+        {
+          "agent_id": "energy-agent-005",
+          "action": "set_brightness",
+          "target_device": "light-lr",
+          "params": {
+            "brightness": 50
+          },
+          "confidence": 0.8,
+          "reasoning_hash": "5de7d186ebfcf4561fda8ca07d42e21e6eed36b32ce5cbd630fd7bbe618820e4",
+          "signature": "2fff3d65273c9ef734bad9fb7de84098fc0af1772f66ce24a5d85231072e85a04c69d9532faa915b184ba81a90f4fb122d1ccd4f1d018b67e91d35795aa6600c",
+          "tx_type": "agent_action",
+          "timestamp": 1772327275.3974774
+        },
+        {
+          "agent_id": "energy-agent-005",
+          "action": "set_mode",
+          "target_device": "plug-kitchen",
+          "params": {
+            "mode": "eco"
+          },
+          "confidence": 0.9,
+          "reasoning_hash": "b6a7843379512ce787b91176335b9bc51a91991be5506ddbf720a4a13145c03c",
+          "signature": "32159ff4a0b700a5f257a8f75008d24cf33bef81f8b8f0d97725f91d496748648faa412ed3036afa557736b75e673ebcf46cf149f93b8c616514d2d04c266207",
+          "tx_type": "agent_action",
+          "timestamp": 1772327275.3974774
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {
+            "message": "Runtime hours (8500) have exceeded the 4000-hour service threshold."
+          },
+          "confidence": 1.0,
+          "reasoning_hash": "ef64fc0a0fffd4b5cc71306739cf9c7f1133aaf1541c2385a5d8fe3946fc581f",
+          "signature": "95998959912ed8db712b58000653f61a9a0cba1a084ad6b83fce0b3162701bbf6d1157336d53902beb700dba7af16ce5f56d4d9d625addd96debcfc372153004",
+          "tx_type": "agent_action",
+          "timestamp": 1772327291.6818547
+        }
+      ],
+      "difficulty_used": 3
+    },
+    {
+      "index": 2,
+      "hash": "0000afb108f496dae12dc1b31dbcf7ca27691ac3936915f18e3ab3f91c812e26",
+      "previous_hash": "000e16f8c0e615d21366a99891fb05760ca59209ff1950ecc994894b003c9057",
+      "nonce": 19913,
+      "timestamp": 1772327359.795022,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "944699575da9bf25377cc43465410b1ca07297f60a20e870b5a06ec84a86e147",
+          "signature": "184c61587a5b0b67127f7955e0bb989c1ea282a6b89e0b2bebc16681d316254ac00da9fd7b4794a705beb3577ba45564b26e782b3742a172ee9b7f85e4425501",
+          "tx_type": "agent_action",
+          "timestamp": 1772327317.574552
+        },
+        {
+          "agent_id": "energy-agent-005",
+          "action": "set_temperature",
+          "target_device": "thermo-lr",
+          "params": {
+            "temperature": 23.0
+          },
+          "confidence": 0.8,
+          "reasoning_hash": "7122faf9c90b111d984f6e7740b086759c92978ac6f8b087d92e8c92238b44bd",
+          "signature": "bf1e0042d0481f27801da6f4ef335beeee01d974d71dd8ea936a3c101c3b60ad15a278503a49a78641f00a2d5f209a322d8b1b30aec10448f7bae50cf67bb107",
+          "tx_type": "agent_action",
+          "timestamp": 1772327345.3731503
+        },
+        {
+          "agent_id": "energy-agent-005",
+          "action": "set_temperature",
+          "target_device": "hvac-main",
+          "params": {
+            "temperature": 23.0
+          },
+          "confidence": 0.8,
+          "reasoning_hash": "8e21a1125a7a0507c7f1b397a220b60b4e53c43db16fea31152786e091d14a30",
+          "signature": "d68a1299e9c6463557493f3ef94d4b9818c297f8304301f486e93bd17e874eb7dc7cfa5a9a69820e6bd5691874bd0b45dd7e1654c0bbd93010bcdb8b98210f06",
+          "tx_type": "agent_action",
+          "timestamp": 1772327345.3731503
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "61f41385674dbfa9935c5bd681986c446e37421df06fde3f0b4574bf08fb015b",
+          "signature": "19e0b405a970a42ef89f6f3b556704d67d4034388e3aecee9f8c565b0280204f436bf56cefe7b4c4a68092f5def95228de581010f5b8b0b1000597f59a6a870f",
+          "tx_type": "agent_action",
+          "timestamp": 1772327359.7474499
+        }
+      ],
+      "difficulty_used": 4
+    },
+    {
+      "index": 3,
+      "hash": "000081fa672f64c69753248b7f0cfdf54257f87271f85892dd4fe03f4885e256",
+      "previous_hash": "0000afb108f496dae12dc1b31dbcf7ca27691ac3936915f18e3ab3f91c812e26",
+      "nonce": 115562,
+      "timestamp": 1772327462.8182497,
+      "transactions": [
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "a90f32e12fdc17264318f1946b7d76ad2a94e558c96676bdae195a3a9d3655ca",
+          "signature": "0a40ca093e21088929eca13d70e8f3151d27ffe7bd4df092c9c7213a2110e9a639de5dd26c01862a8e7e6c52406862dff82d9ea0ad708b807161ccab83bf020e",
+          "tx_type": "agent_action",
+          "timestamp": 1772327399.86768
+        },
+        {
+          "agent_id": "energy-agent-005",
+          "action": "set_brightness",
+          "target_device": "light-lr",
+          "params": {
+            "brightness": 30
+          },
+          "confidence": 0.7,
+          "reasoning_hash": "a29807b680ce5a36db01278d3d4d481a05902136ce0eb9bb2aa82a572744ae68",
+          "signature": "009bcfea74f045b1fcd98770386cfcbea5ffeaa3b3c366b70ee44eeca28462b97da1ce6f1375cfc0cef25831fe2550128af9021c52f8acb425fe4f2cc1675e01",
+          "tx_type": "agent_action",
+          "timestamp": 1772327422.3335674
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "fefa7297898fc04a75d473ed1a9be0529fdb22d14bf603f16fcef17cd78f22eba1aafbcfb7e5ceb7c1c6ae2c42b031a6bfbf9acdf2c3dd3452ad3b65804fc305",
+          "tx_type": "agent_action",
+          "timestamp": 1772327371.4049852
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "263209c29e40b0ef14e61aab10865f70fdb060ca2ae4278567a761f07a6135efd43b60b7b13b430df3e991588feb944560a898b87266da2be7cdaf345a9ff90a",
+          "tx_type": "agent_action",
+          "timestamp": 1772327371.4049852
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "b3f88c14b03fd150fe2c80b3aaaccb36e1f3eae500f05e8deaae07018af92ea6",
+          "signature": "db567ba59edbb9e1abaaad0d92a1cb4493a34dffc913f115d3df0baaec76f8c527c598eb9124afa11d866b51f4bb1e989c65d675e7d36868a6481d1f0972040a",
+          "tx_type": "agent_action",
+          "timestamp": 1772327440.4693213
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "cc7e6a2686907bddc75f00f6cbdbe963941a76b4296b8df1039ab4141c6532cc27177c97aa7540497f5a34ddf32a8433c8de7b24d39c829b8b0664e3b4d01309",
+          "tx_type": "agent_action",
+          "timestamp": 1772327371.4049852
+        }
+      ],
+      "difficulty_used": 4
+    },
+    {
+      "index": 4,
+      "hash": "0003d951d3da590a5f70315eaf370863253e91f274bf531e3da0f0e0d10c8517",
+      "previous_hash": "000081fa672f64c69753248b7f0cfdf54257f87271f85892dd4fe03f4885e256",
+      "nonce": 6856,
+      "timestamp": 1772327560.2688453,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "9c8f06f7304d2ec5163b74e37e2c8ff60ed0752bb9d2bd551c389d63b4a675af",
+          "signature": "e62c805d55ebaa83aced01c09761ce58ddc2db930f079fb835142f792b7cb722363d17b1433978d0c06b166afbb9790e0e51448f511c81d96ca503baf402c40a",
+          "tx_type": "agent_action",
+          "timestamp": 1772327492.6553864
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "eaf357c329832812a9bc479b168f0c1c3983e2fb07d1a28c88bb7e788006c9490e93ac75d6fd1dabffc450a904d5c521621ae8385a99b4c6a48c08cd40ea9d06",
+          "tx_type": "agent_action",
+          "timestamp": 1772327470.509666
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "1f6a990247742b22ebf63219b645ff101f263255c3fb488bc92a0a65a3e5cd3e91a83150619a0390374ff99a668be143ea735d4e9e8e7baf40a3d8ba366e8701",
+          "tx_type": "agent_action",
+          "timestamp": 1772327470.509666
+        },
+        {
+          "agent_id": "energy-agent-005",
+          "action": "set_brightness",
+          "target_device": "light-lr",
+          "params": {
+            "brightness": 20
+          },
+          "confidence": 0.75,
+          "reasoning_hash": "7db7a19e6f8f2e73421e23459a0ede30218e4580a28772f070c66c1d0be0d68b",
+          "signature": "9bb6d319ad56c3ce413de899cd91984e2857da371b525ccfe109b995f87700a0ace0d34204d43055de4e1d130fb06639ed080af03a0b1984bfd88d451074f407",
+          "tx_type": "agent_action",
+          "timestamp": 1772327517.8890452
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "8bfb284de1955416478005d3b4676f3ec87b7c7458f180b18defdc19f21f5409",
+          "signature": "0c0e82663d8c3556a656cb21fe1e1096ba2f9bd67c656e54ced01b8029fd053ee44a8f0c038838865f8264f4a51ffe0c4b4022a6366e3f363731cca2153caa08",
+          "tx_type": "agent_action",
+          "timestamp": 1772327536.7082973
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "1c7bb66d71354ba1bbff95f1edfb158a3c361b6f1be8f3393af5294b16c1b30923e567cb15dfa8efbebf693527c5fa6aac1ff58188f2f2e9721ee566d956280f",
+          "tx_type": "agent_action",
+          "timestamp": 1772327470.509666
+        }
+      ],
+      "difficulty_used": 3
+    },
+    {
+      "index": 5,
+      "hash": "007b8d885d3381dc67c2aaa5ad34d1f8af1a5d3698fb2faf90f59fa78a743ee4",
+      "previous_hash": "0003d951d3da590a5f70315eaf370863253e91f274bf531e3da0f0e0d10c8517",
+      "nonce": 247,
+      "timestamp": 1772327622.5965972,
+      "transactions": [
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "8ecc3c4008cc456cef929caec82410fa09f01a28bcf8018fdaf6a1e6165e6eb4",
+          "signature": "4fc373453ad14384e8923e5c6a94fa31093e32f9dbeadfaaa8bde54b5856a7f6be3a86de4b55a0da0b4dc62f91006747a89cabf64f8318f5faae78971bb6f30b",
+          "tx_type": "agent_action",
+          "timestamp": 1772327591.610401
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "0dbb2803638d71657f0897886fe90dfa48968dc2231358514db74321dfd0879c",
+          "signature": "99c7fdc019d624678aefc89687679885ed6b328e5290dac8319ded5dac75905b245cf85050e02798ffbb5f1666b916da546c8cdbdcbab9d97b71feca65638202",
+          "tx_type": "agent_action",
+          "timestamp": 1772327622.5461395
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "dba1a30ba3536483dc6b47c0b07558c0109b2393a85fabe5003c31a90116e65ad5971e322744b5dc61a9c303da5bb63cea0730e1ced3ad4a5cc9b253cf33340b",
+          "tx_type": "agent_action",
+          "timestamp": 1772327565.5390873
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "35a8f74e2293ae92a930736848e1cd5c890a50cc9d1bdca1a6ba639b0759bcd5",
+          "signature": "3bd6407e7b58101db39240cd4ed87968b0e5096d39f2b5cdcb7fe4a139f823ac48a7d27bf3770a3dc6126ea4ff9133f153fc546e46a9d9269c96b967adb90201",
+          "tx_type": "agent_action",
+          "timestamp": 1772327565.5390873
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "9193ee6bc41a2058ec5de7704582679289e2c2cf4cf32923ae51a68948a2b5d0a8bafd8a1a141a5392055458ae5abbe427d507e5a2231fe68d7dee15e3289101",
+          "tx_type": "agent_action",
+          "timestamp": 1772327565.5390873
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "a20c0f7c0c737bf91ad535192d4fe2d17129aa1d69c6ca26a6bc83e9a517febd5faab5df11246f859eb1a820ced56879acf5ca579f8fc14a2faf50e0d4a9820b",
+          "tx_type": "agent_action",
+          "timestamp": 1772327565.5390873
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 6,
+      "hash": "00abd3dcea54a2404bd9f06b9ff523dc4bcdb2df0b9a4db4b391fc1dde1585c0",
+      "previous_hash": "007b8d885d3381dc67c2aaa5ad34d1f8af1a5d3698fb2faf90f59fa78a743ee4",
+      "nonce": 68,
+      "timestamp": 1772327711.2924645,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "9033a97c8b5eff0c09e87cab8cae540546a91ac6faadb2fa33aa2703eb50c24e",
+          "signature": "3b1adda168c34035a2b5d373c0ac1e02c117cb456a35e58f103a061ddd516c601d9fe66b423f013f8570669644c762c8fc095c022b9653c5c8793672db9b2306",
+          "tx_type": "agent_action",
+          "timestamp": 1772327651.5522692
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "1f41a749778af16a43c09032d71c8193eabbabe3fcc5063e8abc872a059cb2b95733bea930bf2a3e47515810f9e5bce217a1f5ea0121ecaf7cf4ad9a294df807",
+          "tx_type": "agent_action",
+          "timestamp": 1772327627.703094
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "169b77b5d9508f00e8ea3546da8f1e77a5f2db30499515553e26e1f348ef8d89977c8d5e3a42ec75db674cf03205ad76d4c09fb89d8e7a5ad80ab8a1b026a505",
+          "tx_type": "agent_action",
+          "timestamp": 1772327627.703094
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "5bdfc8f89b9efb17649b6c6375a101d2fca554e04dfa8a098e6a11ed870d6570",
+          "signature": "84f33413b3ac79187745af53dfa12ac25ec6c89d4327bb55b5089b0374417ca3ebc519897086314afc69db6aa453b312fd0f27032b6c93672cca1bc96e7a7102",
+          "tx_type": "agent_action",
+          "timestamp": 1772327691.1752522
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "d27a664efc66acda1a11c5a0aaa9001ee32e13dab767e4c56a57240ee2f65323",
+          "signature": "3ec7a577834cb54fb726aa708aa0649590b367d6457c5b1fd810a0accc4298ca6b61c56991935f732f6661180f94b5a9365d3987f66d327663442f8010f64500",
+          "tx_type": "agent_action",
+          "timestamp": 1772327627.703094
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "04a2e315e5bd8398965900b44155958b67d5937f3fa812398df6783132d0ee6032ae55cc00e1bdc795b5602c8583ed9e7272e45fd552f3429b49d7a0c816ff06",
+          "tx_type": "agent_action",
+          "timestamp": 1772327627.703094
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 7,
+      "hash": "00d199252bcdd4fab84744c47bfc6a2f166713027d1813809bd1b2e35ff25062",
+      "previous_hash": "00abd3dcea54a2404bd9f06b9ff523dc4bcdb2df0b9a4db4b391fc1dde1585c0",
+      "nonce": 346,
+      "timestamp": 1772327767.874599,
+      "transactions": [
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "d9e1a1a0d6bf94ad68e71d099a1f403314c8b647f44c2b3cb0949fc646c9bd99",
+          "signature": "e9220eb5aee83713da2a027b15959c3d6518b2fae7f77062653abdcc785da1196bcfc5e374c13dfa5fe0965f04b97e8e4b278d6de723e462b07016aa6619d409",
+          "tx_type": "agent_action",
+          "timestamp": 1772327743.518384
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "03ff504a3eb776d269fa322810167d543d615efb1add410e83b86e5065ad1d96",
+          "signature": "83f1636644677d40dcdc087ae61764c6af6185ebcb87472069f9fb1335bcdbc4e9730814adea8b7c813370b8260ed98651d7e4ada790b5c9c38fa38a0aed7f03",
+          "tx_type": "agent_action",
+          "timestamp": 1772327767.8214812
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "4b79371ab2b91a02e273a23f09ec0e4b1f0006cf3ad9fda6f1c5045a258420203aafadea82931b603cc9fd2ec3f1b29a02c083d799c9f29913b51b50751d0003",
+          "tx_type": "agent_action",
+          "timestamp": 1772327716.392274
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "d27a664efc66acda1a11c5a0aaa9001ee32e13dab767e4c56a57240ee2f65323",
+          "signature": "2e781c927d364aefb1a3f819bcb30858402053af6de0e1e9bdacb9b25d6740d17702c09000393fc004deb9c16d08d2d1c822acf776610fe9ec4d216cb003c601",
+          "tx_type": "agent_action",
+          "timestamp": 1772327716.3932738
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "ddba5afc5282bf82bf43152c54f370c6c90126b54ef5d334f5455e3d9d1bb748e4b5777e0ca80a26b4287adb3044858fd45392718a3433fcfff524ae78654705",
+          "tx_type": "agent_action",
+          "timestamp": 1772327716.3932738
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "df6d8610783fbfa6ea1c2d14c3a84e7ffa457c95a2b48204db005102615ea81001ade25945b31d93b7e29cdd5d2f0e1db146de3d4a02fa1ae4c057e24fe33104",
+          "tx_type": "agent_action",
+          "timestamp": 1772327716.3932738
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 8,
+      "hash": "0071d4be5bbd8e5b4e458f93d4f2a3e9f40363ef3de9d6956fa613333115ee05",
+      "previous_hash": "00d199252bcdd4fab84744c47bfc6a2f166713027d1813809bd1b2e35ff25062",
+      "nonce": 344,
+      "timestamp": 1772327854.4920938,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "312e7cf99797fc70a2bbf5461ca5b2f7e3dd66a61a52736906fa20651350e2fb",
+          "signature": "0a339dda118e121f0879cf94d798db0b1fac3e51eebade00ac9f596f047e50dca37e570b801ec3e40b7799afbbe1338dd751d4819b3246fba0da9c2ac0d51e04",
+          "tx_type": "agent_action",
+          "timestamp": 1772327793.9170117
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "82858515ed1b7da1b213d240129687bce32ef37513b222b0721c00a6eed17a911f39a6e8a2e2001275faf4747ddac2c6d1d952ce0e5321d77ec1fb1be50b5b08",
+          "tx_type": "agent_action",
+          "timestamp": 1772327772.9844007
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "6cd70d2d9a16e8a2337e7701dc6dc310acca82ec4381cbb1cc35dca2b7f2428e36415b42375e68124cd42b39bac3606fc09a6fed03ca1b495dbde9075ef0750d",
+          "tx_type": "agent_action",
+          "timestamp": 1772327772.9844007
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "20b9e8efe0a075b5e74498e2b3deac3d69c30dbec7396d4d4f3e67c8506e399f",
+          "signature": "155ddaf937188a4cc6d133e45dfde246349e361dad1a9c9a9f595311fd6dda7385f6f55c78b65dfe4d969e104d02372ca667f0b6734b83ce556297841aace009",
+          "tx_type": "agent_action",
+          "timestamp": 1772327830.5824978
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "d27a664efc66acda1a11c5a0aaa9001ee32e13dab767e4c56a57240ee2f65323",
+          "signature": "bd8cb02966622f6ee011432d11c6fb5b5bc505864b61e70b086244f88c9cf35d877d92b7ae2f6a908da9d0ef4cc169f5f27cc78ff44870435408147aa21f6d0f",
+          "tx_type": "agent_action",
+          "timestamp": 1772327772.9844007
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "4de87b6b1afd10c258da44fd471e1e318c96610aed50c1a7ea184b129065cafef57ffbce8ddd8ea71be5ad0446f251de878161e67178f4885ab296b15af2b60a",
+          "tx_type": "agent_action",
+          "timestamp": 1772327772.9844007
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 9,
+      "hash": "006ae726c601bd39204efe2c0a468d740aec0a9612883dea1170b01e916e97c2",
+      "previous_hash": "0071d4be5bbd8e5b4e458f93d4f2a3e9f40363ef3de9d6956fa613333115ee05",
+      "nonce": 43,
+      "timestamp": 1772327907.9918196,
+      "transactions": [
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "320af15ad4f0f8585de934af70a9805d16b974edbb0d4178bc0a7227f1504f2c",
+          "signature": "ec84f01ba383cfd243fac607089cdd2b1bb1b50d4474acfb357fa7bebd743fbc94dca1cf3879629096e8a1e62cf4344687fa7aecb1e2ea85d9b8c282cdd9690c",
+          "tx_type": "agent_action",
+          "timestamp": 1772327883.7358315
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "0c9aa51e7067f8632580278c12581e5cb05df6a8ac376fe68bbdba883aba8ec8",
+          "signature": "17fb75b9c37b7be05823de8bafe15fa1909437fbecfc4077a2a98fd4395e72fca1b8b39ba3628dba2a1fa8f0a5af8bb5d0a65af8abfc54b0e453c10155bc9d06",
+          "tx_type": "agent_action",
+          "timestamp": 1772327907.943624
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "b2dc025d1ba81be4f1850bbd5d5877fff8ea48b0b884b42d10ece35edcbf7d5a515d2748add1852fb3e2d2f6f8b6403c06ab78963f5276a0a9417e4b46d7c304",
+          "tx_type": "agent_action",
+          "timestamp": 1772327859.6101654
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "d27a664efc66acda1a11c5a0aaa9001ee32e13dab767e4c56a57240ee2f65323",
+          "signature": "655c8cc20ebedfdfff73cfb3d6c3c399b732d77dad07415c8f6b50243a2070cf885e495630c6453eaeceead98d87e55d3014598571ed8ffa2b918cff9267de04",
+          "tx_type": "agent_action",
+          "timestamp": 1772327859.6101654
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "a4f35c0f5b9808dab62b3121939d633ac7b5f07391f489bf224bd8631dcc528d0ea4ebff3a6979580daaaaf61b1fc2ea31efbd76b1949d7f6c924c48ac334902",
+          "tx_type": "agent_action",
+          "timestamp": 1772327859.6101654
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "601fa3d138b2c3e22a4ff8afbb1a6d68a7ec0178d27be3dd6af48aad1bdb5fcd46742319dc220be27b4d28a8f51f53a5ffdeec049dadbe29e8173e3c9dec7c01",
+          "tx_type": "agent_action",
+          "timestamp": 1772327859.611166
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 10,
+      "hash": "00a9574028cc8ddf70652e668c4497ea915f7047e5da0d2d083d10e6c67195f4",
+      "previous_hash": "006ae726c601bd39204efe2c0a468d740aec0a9612883dea1170b01e916e97c2",
+      "nonce": 7,
+      "timestamp": 1772327962.9282098,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "3fdab0e47f8691f24b129e349668f26905c032d6d66f5237c368a840464a365f",
+          "signature": "e83f728e180968b5cf5c7deebad0441d5eec1f01f850a66a1a1032b85207c95beef6fe5168f19582f1ee8387dc0016059278c03f651a7de20ffb807bc96a9005",
+          "tx_type": "agent_action",
+          "timestamp": 1772327932.906492
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "90f6183e50552e28525c2c3b61f79ee8bd8e37c9c84035a5e8db75c7781a972a",
+          "signature": "f715b807ccd07e9d5fcc489c1df9da19c1806272f44ee1e662beb97339d7243b903cfb5f2c7c1b20c2a99ce370af12538d3d362d258645e71b9ced4259022902",
+          "tx_type": "agent_action",
+          "timestamp": 1772327962.8818264
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "e0dec089809bac3ff368ebf7874a40ffdfe42e7a92971ca7839f1f871cf5c4282046892ba27708131834aa35df5986218320fe1eedc3ea77a8e307d512e70400",
+          "tx_type": "agent_action",
+          "timestamp": 1772327913.097642
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "d27a664efc66acda1a11c5a0aaa9001ee32e13dab767e4c56a57240ee2f65323",
+          "signature": "54d43607a772722701e39efa3550532ea0bc8b96dc1b3d107e4f187d584f62901ed3c2e6e181fbfbab07e3922f8abf9a2673d2c5519bc82114d35d2610b7170c",
+          "tx_type": "agent_action",
+          "timestamp": 1772327913.097642
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "40f23618b117e190b8a67c61e27d677203e10c3edc385b37972469cf75618520973323ec44790f59a4b6f553a867520751d7f869df13bc8cb53d387445625b08",
+          "tx_type": "agent_action",
+          "timestamp": 1772327913.097642
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "31b6c5fb7e6cb37da53fde495a59bd1334cfef02a5e9e00a058ff2760396cc7ec7aa5937908bb7a7b48fea025c6bb49c1738673d156e5d26badca72ec8fdfd07",
+          "tx_type": "agent_action",
+          "timestamp": 1772327913.097642
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 11,
+      "hash": "00007226f9780ae7ff1f843115a0f44eb3f85b6fab9e0c89643751e088822709",
+      "previous_hash": "00a9574028cc8ddf70652e668c4497ea915f7047e5da0d2d083d10e6c67195f4",
+      "nonce": 335,
+      "timestamp": 1772328020.1878471,
+      "transactions": [
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "c2d093ce8817eaf0fd41772a4cfa5fd1a13612f99a857408ab2970eb0a3f6623",
+          "signature": "e79a26ef3ffe87bfaae73fbfab18dcb4ca42c42d5ee17d0f9566634413bd2c5851e1bf7958a550f4ab1ee5853f2403aa1b8f6aa7e3091b7fb0f9fdd81b724f03",
+          "tx_type": "agent_action",
+          "timestamp": 1772327994.903332
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "634896df00f6c55c35a682fe311a4911fe3cc0942f12b775a8c7532ac0cec948",
+          "signature": "10dd20b9cf33e55b284c223bdb849217d36976ee5db46b2595b057fa220376fb6a92e7803c65719b219d75e2e471a664282c85888164564d6319962025d02f0e",
+          "tx_type": "agent_action",
+          "timestamp": 1772328020.142102
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "359bba4db460ba76a51ce0a5ad0fc4573ebfa7db493551e56deac29b5acf201478a8b8ea6d082e59669c8ae34c738f7aabaa11651d622aae21110b92e4fa2401",
+          "tx_type": "agent_action",
+          "timestamp": 1772327968.015525
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "d27a664efc66acda1a11c5a0aaa9001ee32e13dab767e4c56a57240ee2f65323",
+          "signature": "261a4f8d0263b993eae55e746dbb4d9b1a66cff7622278ac0c8abaa3f5b5c2e6968a134a47ce5423678c82ab7c613672db0138907b537fd814f29a7c07f7d207",
+          "tx_type": "agent_action",
+          "timestamp": 1772327968.015525
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "1c8216919eb069fd955a1cc7fdcad84655f073c74dfd8f7bd3f4f792aa7ac104ca6f523a873195e445765fc80bbef670e03d1ea3733eefa65b14800ec0a44601",
+          "tx_type": "agent_action",
+          "timestamp": 1772327968.015525
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "ab3e9458092f5388034d9e1b339e2b341151f508a923f3f2160130fd994eeb6620f11cf37b7aa4641a7e90fe63146998809ce8899c386c987ac1f98494b4300f",
+          "tx_type": "agent_action",
+          "timestamp": 1772327968.015525
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 12,
+      "hash": "0062eb17a7242f106923cd8b4adc78c5b885f294fc518058350f7df5e5fd2c2d",
+      "previous_hash": "00007226f9780ae7ff1f843115a0f44eb3f85b6fab9e0c89643751e088822709",
+      "nonce": 236,
+      "timestamp": 1772328106.6597512,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "5c0a2e32be65e210a94c270f78061a11188a7e6eea4eef513e7a90c722c8dea2",
+          "signature": "1d0cd8a64007056a702c12e0d8470f4b912a3f595bb37f9dd5194bbe71b7956f092cdfd3ff9289f5356a44a285508873b3d61769f6414c2e75b6867ed8d81902",
+          "tx_type": "agent_action",
+          "timestamp": 1772328044.16412
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "2572acb5c820fc9ecc91775ca59f6a3130f0dc1ce6d97dd23322df59e0aa041d0ac60053e094794dfd28f1c2e71e3f921bc590854c924efcb20a5468c407d40c",
+          "tx_type": "agent_action",
+          "timestamp": 1772328025.2954571
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "e5db343e448461b457fbabd7a6446d3b0deccfa607eeb7c0ba8546d52da6e2cc23bb626ba8e5e000d7905435096077af97136d8400726e357d7d0c27c948df07",
+          "tx_type": "agent_action",
+          "timestamp": 1772328025.2964568
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "de61b599e26afac3d807bd72e4f50e5cfae4b08b79ae76bbfc6cfecf0cd196c7",
+          "signature": "928e0a82e2ec9ff4ef0f0e0eb0051eb61a4e8b0b399fc1b4d6ce3b006fa2659f184a40a81a798cdbfbb645e93da0422051ab95cb66eacbe51c05673a2307d408",
+          "tx_type": "agent_action",
+          "timestamp": 1772328082.6558912
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "d27a664efc66acda1a11c5a0aaa9001ee32e13dab767e4c56a57240ee2f65323",
+          "signature": "3b212371fec706a4c466632cbcf0924615125ac620c6d3383dc9fa8602ceda622c64a84508943f7728b39e7c5ac4362481cfab5a1a602afd92a18ac41dcfc609",
+          "tx_type": "agent_action",
+          "timestamp": 1772328025.2964568
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "e452e8b837688e6abc5241d4f643161ab9484824f9fd4480418577421f1ea7457a7fbfde6f0540f4d8cb71876fbf4f897478af4d3e57f90152ba9904efa6b100",
+          "tx_type": "agent_action",
+          "timestamp": 1772328025.2964568
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 13,
+      "hash": "00321a3780b35db20ee435d8067f2e42ed46e12c93252c0a7a9cf422efd93acb",
+      "previous_hash": "0062eb17a7242f106923cd8b4adc78c5b885f294fc518058350f7df5e5fd2c2d",
+      "nonce": 19,
+      "timestamp": 1772328197.4013126,
+      "transactions": [
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "0f255fa533fd4370595ef912424da9e0b520192e51f14fbcb49c139a2e3f73e8",
+          "signature": "251bb9b26673772bc55b424161b3e2a6f9171d5ba81c6209eb5ffa5ca84dfd70bce6a2375dcef746cbe90c5263396ce38de995d2f624181d8a7d3ad776ec6a0d",
+          "tx_type": "agent_action",
+          "timestamp": 1772328136.3459246
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "bf39a002cb6da75ef740e9c0a32db862dfa724a6c50c4456d6dbf781a774e35b7c81a9376e03629426d6502e951d640af4a6964a021a582e20740bb194f98801",
+          "tx_type": "agent_action",
+          "timestamp": 1772328111.7657893
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "db8deb66d897b172b51cc9b8edbe8b6487b4a79bf5db456ce62eea3476e64657effb5003692fe5be743aad13ec9969fdfc9bdbe2999cea86bf01d8173f6abf0f",
+          "tx_type": "agent_action",
+          "timestamp": 1772328111.7657893
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "ae5adfab1811879dd3a65a16a2aa8dddcd8cd1c1fec4ff7ced9da1525d480d94",
+          "signature": "4f4a0d7ce8e5e39d1454052e0cfed96eec7c85090d589b19f731d1e10c5c5146a4c41ba9aa3f3679b1eff50da8d9b4fe59359b418ff26f90266a479dceec1604",
+          "tx_type": "agent_action",
+          "timestamp": 1772328169.5923388
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "d27a664efc66acda1a11c5a0aaa9001ee32e13dab767e4c56a57240ee2f65323",
+          "signature": "1cc8e6f8bdc7de525037e64c2b0241b07fe6479830bca804a895262374d611b4d9eff2cf8638139adb65e40e4d1e37e59ad7d7779ad6b240260efc49ecfd1c0c",
+          "tx_type": "agent_action",
+          "timestamp": 1772328111.7657893
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "1fcdb4ee2d436f7b8e1e1c11137003f56e260be9e5cdf73387dffe3371c29f54c8e2d3f569ad5b38b2cc4094b4c5495f6472561e4b53ada250927bb4a3935e06",
+          "tx_type": "agent_action",
+          "timestamp": 1772328111.7657893
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 14,
+      "hash": "00d862be094cd0b74396c8353d2b1ba7b95e0fd6270bd23badf48702bbc7bdf3",
+      "previous_hash": "00321a3780b35db20ee435d8067f2e42ed46e12c93252c0a7a9cf422efd93acb",
+      "nonce": 441,
+      "timestamp": 1772328259.2554836,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "ee88d71a266c2f3e55373cda24db347f3c65e3b7301f0df1dc004c2c60c80c2b",
+          "signature": "2c1d20d4b57a4e773ce5ad7df7bcc1665c6d390ced32e69a8efdb12db7f342a7a3c8c482536d4860105707e437e581838365c710266d9ff1c1a7f0cabf4b4f06",
+          "tx_type": "agent_action",
+          "timestamp": 1772328226.7672896
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "3f22b721339c98e5413ccb62f82b1eafe99d35fbd01d759c022f5bd7b9892e4f",
+          "signature": "1d74f9c7f6950df84e4795211b28cb2d861e1aec67f03277d60bc5fb1fe311864b0c1dc0efa70cb06f458f8f1d2cdffe08dc631c764e9950acda7319401fe40f",
+          "tx_type": "agent_action",
+          "timestamp": 1772328259.2081451
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "ae342fc5a2a9f107814039f650c337c54806d60a1de74621e218933cc598b3afed36137b6b202e052f7be53a7ff6e856a302127ecfb1b44548c6f46165684b08",
+          "tx_type": "agent_action",
+          "timestamp": 1772328202.496278
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "d27a664efc66acda1a11c5a0aaa9001ee32e13dab767e4c56a57240ee2f65323",
+          "signature": "a90850b567d003821d34f188342a6a8bf8d8bdeb9002688126421a1d3902cadac7632701abfc583b59442c664b11ef85fe70e23d744b25fe3ed480ee9eb6fc0c",
+          "tx_type": "agent_action",
+          "timestamp": 1772328202.496278
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "d6f4558637ea05708fc5287485410ed0b281564d01445cafe6ec448b3987852ee308638ec9a9776440e1bbda99559829a2617def3f42e0499a7b98caaf289d0d",
+          "tx_type": "agent_action",
+          "timestamp": 1772328202.496278
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "266a5ec21a2295f2e8e4576b9fe4936652b3de8988310b9030f761ab1f4eca68e1ce1deea127caae97df16aa35af2c56f50cc30405dab999ec0439334f36850b",
+          "tx_type": "agent_action",
+          "timestamp": 1772328202.496278
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 15,
+      "hash": "002d4cb962834146bf7acb57f5a0e8fe7803033400c317f1c560d5ee36a6aab7",
+      "previous_hash": "00d862be094cd0b74396c8353d2b1ba7b95e0fd6270bd23badf48702bbc7bdf3",
+      "nonce": 400,
+      "timestamp": 1772328334.076107,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "lock",
+          "target_device": "lock-front",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "fcfb8bf45577d866e615fb73925d8b18878842164b6184bcc428d9c0ded423d1",
+          "signature": "09af7de2980016f9edb7c78bd08563085be1d244f33666ebc161cbeb1ea8faaeec53d593a28c87483fa6aa655031d2166566752503ff1736f370210b0de8f00e",
+          "tx_type": "agent_action",
+          "timestamp": 1772328286.3230276
+        },
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "7052f222647c553f0039be18f4eba59a1e6fe8e275297e3d98660ab452bd821b",
+          "signature": "27f9abe76aa7ab942344cbd3604157c54c126b9d84850e0b2252b2ad486ee1437276b34e0083891c462ff75eb860259043091074ac0d184a7d6dfc3c8babf507",
+          "tx_type": "agent_action",
+          "timestamp": 1772328292.6758723
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "87614c6d85d1034fb73265c3aa2d0fc09b73a25f888e697660ee7f2b0a635ab68fab66371a6e1dc11d56f79df12026d164723ae7c17d0f2a2815dd7f2a39d10b",
+          "tx_type": "agent_action",
+          "timestamp": 1772328264.355471
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "e8c49c2c74f57d433d89708e3fe3a4d9961301ed9f69dc0b3e5db15760b83aff",
+          "signature": "e8d3d171a820a8032c0bd680aa96c911a2153f24e96d1203ead75dd2f949c40092c21e04f4d5a9662b0eec97292c3597c74bb89d992c5f332492a0ed8d192d09",
+          "tx_type": "agent_action",
+          "timestamp": 1772328321.321704
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "4d7d249a3e733b80e316a0320fc6257fac947c9f5203f5ef756d96fb5c32f1b9d8bbb5b1e0d19095c2c21a1ff758666a7d3bd9e9035774645e3219ddc7044d02",
+          "tx_type": "agent_action",
+          "timestamp": 1772328264.355471
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "d27a664efc66acda1a11c5a0aaa9001ee32e13dab767e4c56a57240ee2f65323",
+          "signature": "93e8377c86909709cc3c03bb9877028a1594131beec89738a73e86738444ad79bca708e880763cfca4e1d4008e61228b43ac4f25773c2a91a9f397ebb08e4d00",
+          "tx_type": "agent_action",
+          "timestamp": 1772328264.355471
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "b3308980b0654f9f4defc9b76bb213beef4b42466d6ebd29449e00263e72b10880b751b81de4a4fe95ad234ea2dffa2488124881dff652395edc8e4dd2ed9b0f",
+          "tx_type": "agent_action",
+          "timestamp": 1772328264.355471
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 16,
+      "hash": "000fc47715cf4d81cfc0b24e9cfa910886cc6754b310eac746b447f75afaa874",
+      "previous_hash": "002d4cb962834146bf7acb57f5a0e8fe7803033400c317f1c560d5ee36a6aab7",
+      "nonce": 39,
+      "timestamp": 1772328420.068793,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "39b8391cb91d1c2b005329a2f718dde235a5c14e71190ca5f8e307ca67bfa37b",
+          "signature": "d744c36d999b8e8aff792650250ca95c72f88b56325fad276bda53147cff5e5f2ddb4b43175911cb590c7abd75d43579689a129fa925e26f9cbdbeae40513802",
+          "tx_type": "agent_action",
+          "timestamp": 1772328357.1660154
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "af7980cdaac524d6b70f64b3d24269af4b6faa1fcfd9e853b012aca6d7d660b3c7be3860f752d4386ecf5875cc4798ef91fb2f27a46db48af8efe4371a8b790f",
+          "tx_type": "agent_action",
+          "timestamp": 1772328339.1820922
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "bcf8a40452de0aa6bce8a4bdec174504ec9ad41b49b95db9119927b015932e3b69b4826ccff29e014744f1941800246a8521c716a67513c45be9ac007abc5c07",
+          "tx_type": "agent_action",
+          "timestamp": 1772328339.1820922
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "eb7d7a4358449b1ae599064134b0ee36e4c4957640f8bb0806dbdadcc1a8d853",
+          "signature": "fc6a43586553513da0ad3044627910c3e96e51742f9a759572eca50050055b2a6cec9361806d969b3c954a4121561dda4a033f284d2898a4354d3ba45a07b808",
+          "tx_type": "agent_action",
+          "timestamp": 1772328397.641418
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "d27a664efc66acda1a11c5a0aaa9001ee32e13dab767e4c56a57240ee2f65323",
+          "signature": "2ce5b1cfa4e6a244642655b94f52fed060224ec4122f5ae87043d703f0367b07ac883778c4c251ea85d60052310beb7414c8d6abad0c2de3b148b4bb0e2b9d05",
+          "tx_type": "agent_action",
+          "timestamp": 1772328339.1820922
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "85092729572d3ede726a5a094b3e605db150e86d71f4ac1f22e1c4711e7dca3797d4a62065c2c359083a7af87c9b9a754266aed398edc7d504ca978542dabf08",
+          "tx_type": "agent_action",
+          "timestamp": 1772328339.1820922
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 17,
+      "hash": "003157d471a861cdefe6989b0d2c035da197b8d39c33251764361d690cd3a717",
+      "previous_hash": "000fc47715cf4d81cfc0b24e9cfa910886cc6754b310eac746b447f75afaa874",
+      "nonce": 79,
+      "timestamp": 1772328518.4914954,
+      "transactions": [
+        {
+          "agent_id": "safety-agent-001",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "427742806d6c908b7430ebb02fd819f807ee3698db4392bf88d3e7e113056a1e",
+          "signature": "92e3a17eaaaaebb662afd6c1e8829937d63da3d76835faef807f70ae023f448ca4571a4d4d238f114013329f96051c6ab1ebd9af5ad843b6a59c5f5d2903ab09",
+          "tx_type": "agent_action",
+          "timestamp": 1772328455.416419
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "e9644df2f028904674ee28caccff17e7f13538191817b7ee7f2f75e13e4c9c8f726e502c5d573feb34ab1506cbe9ff808055460413b7202c0cfb1dfe73a3030e",
+          "tx_type": "agent_action",
+          "timestamp": 1772328425.1717756
+        },
+        {
+          "agent_id": "safety-agent-001",
+          "action": "unlock",
+          "target_device": "lock-front",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "84e7e2fb2a25b7e5eeec7e0d1506feadb9f822f6787c63ee0cc27f7fc0fdba60",
+          "signature": "d5d1514ec76a406efc7102a76d26982d86aab3f7409c27a64733414e91591b07df824f628f5ef960dd202d56f042ea9dad1fee6174e221a091d91509a5106709",
+          "tx_type": "agent_action",
+          "timestamp": 1772328455.416419
+        },
+        {
+          "agent_id": "safety-agent-001",
+          "action": "unlock",
+          "target_device": "lock-back",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "84e7e2fb2a25b7e5eeec7e0d1506feadb9f822f6787c63ee0cc27f7fc0fdba60",
+          "signature": "a768e07f3c3e6c266233000f13797450d0e6cbf95d92953ec420dd225a0a3732b5895f11c82b129720a956f22559f22e0e5bb0418a4b6c064eeba7abba27a704",
+          "tx_type": "agent_action",
+          "timestamp": 1772328455.416419
+        },
+        {
+          "agent_id": "safety-agent-001",
+          "action": "turn_on",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "ea0c16c534434e68718c746e158db8b22252478cb67ff9e3219e3812789565b9",
+          "signature": "5c2448db6326a257541bead6f44004fc5ce299de3b63919b5835fe277958e0c90d52a5bfe0c0fcf3429ee4a45bca3786df00db73e7848a5f1d6f835f49ea3507",
+          "tx_type": "agent_action",
+          "timestamp": 1772328455.416419
+        },
+        {
+          "agent_id": "safety-agent-001",
+          "action": "turn_on",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "ea0c16c534434e68718c746e158db8b22252478cb67ff9e3219e3812789565b9",
+          "signature": "8289dbb50804cb7ff5820c9b3345057289826a7a68766c6012631f6b9cddf0c4295f0cf19fb492af83c398580a335c7fbf2639fb75bd90d3e8880049eac1cd09",
+          "tx_type": "agent_action",
+          "timestamp": 1772328455.4174116
+        },
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "dda89063f7ade8f472426dbd0332b36829df5af49e7733725a148e3b93fe7be7",
+          "signature": "a00e9a6fd801aef3de4ce5e3fc0bbeddfff5a74fe8876c3eddb49b50479f59e6d5012f2e65ccc69baa6dc4dd57c48fb235e0b04ce71c7f64c594974ee911f30a",
+          "tx_type": "agent_action",
+          "timestamp": 1772328482.2902954
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "8cd7e148e07eaf57e2b6056c035730a563337737b6e1b8db5a00561b87f1228d",
+          "signature": "a7a45a46f6cd0e9ff31651632a4576b0239e9ed79d7ff62928866df7b6d89a1edaf1a31c5c6ee0377e23c1c6fd98f87e0a6ebad014dacdf1c6fd11cfbe546d0e",
+          "tx_type": "agent_action",
+          "timestamp": 1772328518.4145377
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "4112008d0da6d8182bc0c49919889b336f73e92f3b7f7a7a13e311c5d06f34c2",
+          "signature": "7a6c49112f64122fb4e1e658b5a6271ce218ce2faee3c6a8735237d2ad198fa42c2852c464171cba90551d0c709da19bca7388d34e42dc8d8b9b877a0e450605",
+          "tx_type": "agent_action",
+          "timestamp": 1772328425.1717756
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "ccb2800565e8c9b816cdd6ea5aa1b1aa61b0c98779858ccd7be39856d1a83a08464eb67c103f640bc6c5a9d98bcbae313794caf1ed9c25b0eb19a6959780070a",
+          "tx_type": "agent_action",
+          "timestamp": 1772328425.1717756
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 18,
+      "hash": "003588095d8061e73b38cb7a86d949c51520bab8b709d3124d40556aac7e4f7b",
+      "previous_hash": "003157d471a861cdefe6989b0d2c035da197b8d39c33251764361d690cd3a717",
+      "nonce": 6,
+      "timestamp": 1772328629.0696952,
+      "transactions": [
+        {
+          "agent_id": "safety-agent-001",
+          "action": "unlock",
+          "target_device": "lock-front",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "f9a5a86456edb2f838214eda0fa3e8c772ce8d645f8638ef202a7829631a894e",
+          "signature": "39b000c7972189f9a9cd201ed508cebd48cedaa8157c44d2fa42ab4a5e860211c685cec0640b111dae3a3207aca19159f0fe44cebc771d463f4abf2b9d7de100",
+          "tx_type": "agent_action",
+          "timestamp": 1772328546.344338
+        },
+        {
+          "agent_id": "safety-agent-001",
+          "action": "set_brightness",
+          "target_device": "light-lr",
+          "params": {
+            "brightness": 100
+          },
+          "confidence": 0.9,
+          "reasoning_hash": "622d6dbb0a98e09dd7d0a22adeabbd517046a20753aa30bcbdecb75d341e25b8",
+          "signature": "f509a25db9cba7f9d317f5e5d7ec6b0d9c4163ec01aa5edb1064396d148bf0ccfaa90969ed353228e445e86b01959623c7aa9eff1a11c8705fb4a60be976300a",
+          "tx_type": "agent_action",
+          "timestamp": 1772328546.344338
+        },
+        {
+          "agent_id": "safety-agent-001",
+          "action": "set_brightness",
+          "target_device": "light-br",
+          "params": {
+            "brightness": 100
+          },
+          "confidence": 0.9,
+          "reasoning_hash": "c0cab58096c4b18b62a0558e758ac605b6e748858db2b2ed126fe1af3230b560",
+          "signature": "6a7dc2c4e637f5c9473d6f461d2bb20e71cbefa6f130f5ea8d0856496da748d389e2e6b2f4a18bb40c7f36db55adbeb47233f545b80d8713d688c25adcb55b06",
+          "tx_type": "agent_action",
+          "timestamp": 1772328546.344338
+        },
+        {
+          "agent_id": "security-agent-003",
+          "action": "lock",
+          "target_device": "lock-back",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "0f429e0454ca23c9e951eba08023f7e5e04f48935264f6faa73be3a0e5ec25e5",
+          "signature": "5f077deddc7fea8fac59980f9181817c1faec066d797afd8bb61b6d706fc7cae03625796819b21ecd48ace1c90df182e0ec41273e2a07c4207b649d49fa3bd05",
+          "tx_type": "agent_action",
+          "timestamp": 1772328560.602173
+        },
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "7273c87bd7da19c8ef06bdd5c74d7da12cea682908692f5a6318539989a7a61b",
+          "signature": "0eaf1330acf6e2b86d3a60e776e678391d182083d74bd4b5aa01dea697e2a2ff43c3c9e81f459315438e530053c4a1b94d47e0fa5f10ec68a879fed9ab0f8f0b",
+          "tx_type": "agent_action",
+          "timestamp": 1772328560.602173
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "0a995f3cd9b8cd41c28ba7bbf01176df89a9dc4207d6bcdd896bfe196273145bc9bebbf142a69dc0b59d349e25e72a95d8b750d5abce508cfb97e94b58073000",
+          "tx_type": "agent_action",
+          "timestamp": 1772328523.591372
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "932b3865a7add199187d9d78432b94ac1ca2f00a26fc1b0a3b1512a2b68f6bb8",
+          "signature": "6423d53a85a2fd9508e87837f6bd2d6a6b771c25758c97b74355f8548e1bd0640b8137fc80ac1dc470598dd8debdeed94abc013818f8a500b4f90de9668c6b08",
+          "tx_type": "agent_action",
+          "timestamp": 1772328616.952329
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "4112008d0da6d8182bc0c49919889b336f73e92f3b7f7a7a13e311c5d06f34c2",
+          "signature": "22ead79ca50c8ac70ad2908bd781c60888f3b6105df24495fd07ad44c96c326cb9bacc8d1f62af92410a119cb7a8a0c444522672960c9d231b65f96bd17b9c05",
+          "tx_type": "agent_action",
+          "timestamp": 1772328523.591372
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "b11cd089d3360986b7646d899c264beec79fdfd0f8c4bf3dde9bbc11eb1d4d24fca72b921da9fb68953e263173ae705256c1878ced11963deda5ac4f1c8e9809",
+          "tx_type": "agent_action",
+          "timestamp": 1772328523.591372
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 19,
+      "hash": "005b996e1e6dfd07a9ed62c02f9933e1d57d539025060d26d853b2803194b7cc",
+      "previous_hash": "003588095d8061e73b38cb7a86d949c51520bab8b709d3124d40556aac7e4f7b",
+      "nonce": 41,
+      "timestamp": 1772328748.452519,
+      "transactions": [
+        {
+          "agent_id": "safety-agent-001",
+          "action": "unlock",
+          "target_device": "lock-back",
+          "params": {},
+          "confidence": 0.8,
+          "reasoning_hash": "901af807b77e3ec570e880e702d349e9a8d7b6ab3a9191baedb07e339ff8bac9",
+          "signature": "21367c9b4b2a1999f9f23f52dec43765842b2d3259cb406372d4c50ad7cdd365c4ca1b8ddf6837d68b0a617b0c9deeaf15ab1228ab235e9fe442eeff25d07a0f",
+          "tx_type": "agent_action",
+          "timestamp": 1772328652.216264
+        },
+        {
+          "agent_id": "security-agent-003",
+          "action": "lock",
+          "target_device": "lock-front",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "45ba65609c12e2de3c5354c11a024494bf54a04787aa2ed98491b5692208a48f",
+          "signature": "8b973353abf43f3410cc7af7503de9e9f7e1ba2ea2f3419ec3e60d93359fa1f6b7403a11b64bdb2d5a013982ab8a690ec72e046a59b582de8122c93752146d04",
+          "tx_type": "agent_action",
+          "timestamp": 1772328668.4562247
+        },
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "b414d248bc761d955e671a8b8470011ce572bd8ab7c72454056f40d20a012624",
+          "signature": "90062e6fec2ffb36928648c336618c351e00b8bb0b7dceb6b1f218c8ceea13350ec1ff35c1eff6b9dbcf8b968190653aa7546b8e866be000a7cb2920956ad602",
+          "tx_type": "agent_action",
+          "timestamp": 1772328674.6153014
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "db605c2bd03a9b006b8ba8ccd7a698b2e3a85e26d89f4ec7866016150285f08f1a599134e57fc165cf47b0fb5741616bfc9409c5d6ee91eb684db725e42e2a01",
+          "tx_type": "agent_action",
+          "timestamp": 1772328634.1715562
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "6305e56d02e400905c5d50678ea75344b68b811173a67aa72361dc32e426817b69f5fea8800f7b8b46e7605fb0b0be4ce2c9ebd42126c8a5068eac628b627a08",
+          "tx_type": "agent_action",
+          "timestamp": 1772328634.1715562
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "2b7a237e15dc518f1d8a266d4719e1e9d12ce72a2fd3be0d758c403a9d9698e0dfab7ca62299a02ef01d396612906fd342075fa70dfc5161e69cfa1e56a5410f",
+          "tx_type": "agent_action",
+          "timestamp": 1772328634.1725564
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "020729da9a5bbeb8c4e1639ea2a625da327f00d288b78ce637e0436052f1e454",
+          "signature": "4be55f2c5df945807f82fa4f015fc786b51b4666de1939d1a6ff5506b331af2160651ac77f1e0c71dbceafd774ed9e56f1028332e205ef7b1f179422cba8b305",
+          "tx_type": "agent_action",
+          "timestamp": 1772328714.7085302
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "4112008d0da6d8182bc0c49919889b336f73e92f3b7f7a7a13e311c5d06f34c2",
+          "signature": "11f11426ffd5d8af4cd4c558a6eacabf28c271adf3fe890a1b0e874ca98594e187aea791e638e1b31f8c7b1e6944983b8ac34d48e59e1e10fe780c300c65190a",
+          "tx_type": "agent_action",
+          "timestamp": 1772328634.1715562
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "f2b6e53a43ef599f70e16d093b28086e3c5e413b4b80c2b840da8b1f64cd474b4869b50ab14ce7fa1f40e96f2edfa9cb87dfc5a73c4042b440c1099018cb7c09",
+          "tx_type": "agent_action",
+          "timestamp": 1772328634.1715562
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "c63216a797538b0eb8f61ee619fa71b3568662baf5fc70a8954c6bc519ee576bbe6ff9e5bb15506cefce7b4a171d7678b6e4e5cbcb442f8b1a2df5c74ff66805",
+          "tx_type": "agent_action",
+          "timestamp": 1772328634.1725564
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 20,
+      "hash": "00c1f855dc6ea08fe314646bd207df6cb72431747bdcc05bcdc3972160c70b92",
+      "previous_hash": "005b996e1e6dfd07a9ed62c02f9933e1d57d539025060d26d853b2803194b7cc",
+      "nonce": 337,
+      "timestamp": 1772328809.6565943,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "lock",
+          "target_device": "lock-back",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "8233a2c8b2616e729a9a5d876c16c9a8668647140f0f1419fb9bba3952fdae90",
+          "signature": "47f6fdc6b223e99ff0e88594fb4b4982d808073639333b4a5fffcd079592baac4ae99447c91811cc8c8b50ca01d8e2eb5981815c6a2cd9088a2a93e7169ace04",
+          "tx_type": "agent_action",
+          "timestamp": 1772328778.9165156
+        },
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "ba3b35ed9f405ff73986a6d504b451b5822cad1b688c8f874ef7f34ac210a322",
+          "signature": "7fff447a80eb84be0f0d7ed008941a0ba0ff1b29f74bea5e50832bce3a431816c188cd6fee6c31701e359e36baa4e21f5ab06b50d4927b38a55e86370b5d4d00",
+          "tx_type": "agent_action",
+          "timestamp": 1772328778.9165156
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "0eb34d7b4432c0197e1c21f564ed04c6de612e8b6fbea3ddab45bed74a771f44",
+          "signature": "f530e2be560951578442630e75bb220048a88012bdce490905e1d60ca77663d1010b7f8eec999f5e65eaa0c11ec6267b4832866fc638e15c24cfdeaaf85aa509",
+          "tx_type": "agent_action",
+          "timestamp": 1772328809.5886843
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "faa28e312a9a624148359091f24dbad651be93f124d01b5e07c0a077ad322a4a9755cc313ebabe240cf02b507dfbb294cbdd2d4dd2154b5b096ea04e89b34608",
+          "tx_type": "agent_action",
+          "timestamp": 1772328753.5577483
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "14a945523bb95d81e7f01efd4b1b97e701a489e288a91432a29ff20aee7bfeed4fdcfea48da93e6bfef41160c94c15e61ca0de58d95e008955d93bcf0f91590b",
+          "tx_type": "agent_action",
+          "timestamp": 1772328753.5577483
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "f1e7c2463df193ee002468e10cfc64d8c87299763c89a2cd7cd9db8393621a5d1157bb03d86639d6b3d11351bf5e2a03a0b0acad506dc34c8f732749be5e5307",
+          "tx_type": "agent_action",
+          "timestamp": 1772328753.5577483
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "5dcc2809fc9f99bb9ac51f38a1c07da91016fa40e613f287b6d05c24f3007762385ce121db260741234cdeb4907d8e501d4be89c6942e0c45ca203827957130f",
+          "tx_type": "agent_action",
+          "timestamp": 1772328753.5577483
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "150d44d71abd4d94e5a032d00bcc6bcfbaa815a43a71e5fec6c7e03bb8e7672446fe30b5efe99613c3c301d2c084a8ba6eca736b0e7d7338ec7554474fa47902",
+          "tx_type": "agent_action",
+          "timestamp": 1772328753.5577483
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "3a96490d56b43790baad78764ab4d9dd8f76f2f65a610ea5f66b6e1b4b11e1f2866d81e8cc6fa9a9338423693be04dbf335ef0151acbb2fc1d957b6e2e09be08",
+          "tx_type": "agent_action",
+          "timestamp": 1772328753.5577483
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 21,
+      "hash": "0010ed7e9569273a515a6b613308cf89709edd87e50b9f77febcf338ed9218e4",
+      "previous_hash": "00c1f855dc6ea08fe314646bd207df6cb72431747bdcc05bcdc3972160c70b92",
+      "nonce": 203,
+      "timestamp": 1772328897.9405067,
+      "transactions": [
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "528f4b63bce2c8f644fc76ed7d773419005b110467a1f051d0a224014ebcd3be83f0a62ec4214324bb50f83338b179d6006ea88f129f48f626f41b063cda900f",
+          "tx_type": "agent_action",
+          "timestamp": 1772328814.773594
+        },
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "8ba0df3a74293e7973111205bb023852c4b749e4609ab7d44dd57abda39f0f25",
+          "signature": "21b86918e715867d0b86c1e1af61d75d201cee64c81eb39fb9c57f97afa93e49671483486945335865f4456e76e6a3069881a943ef3a26319ed533fc192b2100",
+          "tx_type": "agent_action",
+          "timestamp": 1772328844.9337482
+        },
+        {
+          "agent_id": "energy-agent-005",
+          "action": "turn_off",
+          "target_device": "plug-kitchen",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "ce232caa0aeba43445a17310654cddb0602deed81e8e58074643058ab6d522ff",
+          "signature": "871abd055c9df5cff1a6bd9cc19746d464df99129865f64c8082c7756a20967f5fd1d73ce984a2b4c23481c882104a91a9d45e11d7dd406f228d4115f38f0e02",
+          "tx_type": "agent_action",
+          "timestamp": 1772328856.4097714
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "3084edfcf903f5bb2d8d288b1473882bd4af7c2bcdf545590408b3f53a9e6600",
+          "signature": "03f0b9b34a69a15191562c42d74aa71d96356d9843d4156dfc19a62127c12446b66f20cb96560bf3252eec66d72bd92ba41b967c960e4545cd540e99e2bdaf0d",
+          "tx_type": "agent_action",
+          "timestamp": 1772328873.595495
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "8272dbdb813bef9c3c73ce53fc22b62191adcc574328a1db9c171b2aa5bbff32db6ad69b7644d9de08ada4ed728faf86efad15cda5a88c107c1cf3f31e075708",
+          "tx_type": "agent_action",
+          "timestamp": 1772328814.772594
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "dc2f09dd18b4168f5af2ed3bd85060453648c09990a1d1d3101e1cc355ea8c4967ee133282f848ecfec61da6d8691d94a5a0ef916ed8ac241291486f86e13108",
+          "tx_type": "agent_action",
+          "timestamp": 1772328814.773594
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "c1a00447fb57c212d9857ecb1f87a359f58fba9faf5a303f0658c37b1337580132d24dbc74c6eedebc3a492af4fc8b9d8e0bd0edb55eb110b971b3e3e7b79a0e",
+          "tx_type": "agent_action",
+          "timestamp": 1772328814.773594
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "200ceaa28fbae68f45ca26abcf6737bbfde113b1f7c1a23aed84fa403d813d3e6e32ef41f0568e7ceadd13d71dccb82bf50f75dff0c7ce23092896286e2e6406",
+          "tx_type": "agent_action",
+          "timestamp": 1772328814.773594
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "c261f9cd332f276e4f23393a6e0cd65fd52dfad03fab2a01e3e3f3033a3c9b7c4d49413b56b0865df351dbc91165706536267cb260b9fa9145d767606ae38900",
+          "tx_type": "agent_action",
+          "timestamp": 1772328814.773594
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 22,
+      "hash": "00c57c7dbb7bfb21f088e1c6980ab28d6152a979574e1dbfe81437a5aaf23bb9",
+      "previous_hash": "0010ed7e9569273a515a6b613308cf89709edd87e50b9f77febcf338ed9218e4",
+      "nonce": 18,
+      "timestamp": 1772328966.5839126,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "bf0eafbf1a7cb69f11d8dc51f10baf69b8f77760725918ea08530a656a3ffd0a",
+          "signature": "695c699b75b02219993ccd85a4535b21fc4ebf2d73d90d323a208904b82ff20937e996aa5aca297b03fdbf20a99b37a60042adcf3e71a74421a8bc41b8b49802",
+          "tx_type": "agent_action",
+          "timestamp": 1772328928.7744381
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "eb7d7a4358449b1ae599064134b0ee36e4c4957640f8bb0806dbdadcc1a8d853",
+          "signature": "03dcf6089b771526f786a870ef75887d068491e2f132a876779622e85474c9180556f2356a736820d50088e21293a9294dca4671adea6eb5c1b6ec3c1da99e0a",
+          "tx_type": "agent_action",
+          "timestamp": 1772328966.5224276
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "b30d1fb679178ea018b3fcc573572f2846d57fc7a0cb4d4263ef641509c73497ae4c3516c4da8ab0d73fbb3c806381cd88722cf739ad872a7bf933cb27ddde00",
+          "tx_type": "agent_action",
+          "timestamp": 1772328903.0439672
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "a28e24a38f25a675e5789868849fcf2e929be44a54b96d8e76701f72194e6002edbaac5efbcfe2ea74ab78b2571bb5e44c894b92be3cb7cc1947fc8f2d0f110e",
+          "tx_type": "agent_action",
+          "timestamp": 1772328903.0439672
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "ce87c4136d3cd8415336be0c753ba4ebbf161feb2e2871802ec3ce5c86413946967e15f78d1db789e3461a543ad44c66912ed5e1f9151b7a53b6603418437f06",
+          "tx_type": "agent_action",
+          "timestamp": 1772328903.0439672
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "650d9323da5ab9efd9cf3f6650ea15a0e94fbacb0b8652ebccfd5ab29b41d75cdeae5210529029a17d1ff52ff625c6d005a5b863284bf581c180ef241b189f06",
+          "tx_type": "agent_action",
+          "timestamp": 1772328903.0439672
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "set_mode",
+          "target_device": "plug-kitchen",
+          "params": {
+            "mode": "eco"
+          },
+          "confidence": 0.85,
+          "reasoning_hash": "16dcaeb1d23d89bfc8e055233bffb7840e1936ecbada7694ebcd4251aae28539",
+          "signature": "5507d83bf8502d3c1126654e55b6e7c1dac4d4349d1461a5610d799641e2c8d2085476be208b6514e455cde962143612a094dfb01b9edf46f797feceb50af407",
+          "tx_type": "agent_action",
+          "timestamp": 1772328903.0439672
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "3dbb42bb0c1ad39a2484d4b40cc5290599ab1cf9db8e84cadc14d5c7f225511a2556929989cca79f909c2f13f8e491a0dfa1aa044db1a46b8270549000b00303",
+          "tx_type": "agent_action",
+          "timestamp": 1772328903.0439672
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "af1b4a69607b5910defb463579ca4d3c6e9dba2ea7ccc1625db8cb1d64236f5b988d3188d3cf8f32c9a5c23dbb01c0ad7e48136b12dbb0dbfafd97476def630d",
+          "tx_type": "agent_action",
+          "timestamp": 1772328903.0439672
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 23,
+      "hash": "00974b30f44277eab96bb2d4bb2811f8890f72a0b25f7b8dee80eaa4ea8d32f6",
+      "previous_hash": "00c57c7dbb7bfb21f088e1c6980ab28d6152a979574e1dbfe81437a5aaf23bb9",
+      "nonce": 14,
+      "timestamp": 1772329058.6771474,
+      "transactions": [
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "9b754cb572134f9178bb3b19c2cd34483c1da35f10347fe083b77b61e2188670",
+          "signature": "6b6d96dd749143e808dde86553cce84303ab6963cd21b203187d02e4dfea210ce08bea742bdcb274763050450d475bd51761208b2bd15b05bfad745b4cc5cd03",
+          "tx_type": "agent_action",
+          "timestamp": 1772329005.5334494
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "9a5c5f2c5a8d5003c7c05760cfd3e7197da2d4927c61589b6d7b7219f7d86a41447c400fddddd9a80d4723af5195b4274ea7991fc942a2b06b66ba67b7235b01",
+          "tx_type": "agent_action",
+          "timestamp": 1772328971.6805987
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "d902fd38d3d59a375ab2fb514c7bdcc208b35d792f38aadab2712bccd8adf07a09fe34077e892c3cea1fb22c940fc0789dde25ded7ff56eaa1d0ae3fb0d6750b",
+          "tx_type": "agent_action",
+          "timestamp": 1772328971.6815987
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "7871461c6c12e750d24c2d05af4e47d763d90b30cf4a8b362cc946ba39304e67",
+          "signature": "786cc43f46ba231991fd71aeb121d600f4a433585acb5c4657604269a51988d9b4d9554503a5cb71e9cb821222396bef8f299f27f52cfe9bb3f1fb97c4d6a10b",
+          "tx_type": "agent_action",
+          "timestamp": 1772329033.3696475
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "03b030272aff376d2e969f3e34de05c85788ed558dedfa105f01b4dd67a31eb8c7c332b90ac9d6fb6227f4ee672c1fdd161365e1d3bb6e26e1a9dc51808a0c06",
+          "tx_type": "agent_action",
+          "timestamp": 1772328971.6815987
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "16c3caed3b5eb914428c0bc15186ec56b67488107346145dde699ed0383d29954d85f23f8b4cca2d113517caebc003f2f75a69c98ba9d9715f95bd80f8af7704",
+          "tx_type": "agent_action",
+          "timestamp": 1772328971.6815987
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "dc9cc2c4462f75958a00aefbe3d9ae5ae28fc3c9e5227be09cd9e7521835dbaa0616f17b491951e00b72eacb1516b96f2d7d728ec2e73b9b90c05c2dc09b1501",
+          "tx_type": "agent_action",
+          "timestamp": 1772328971.6815987
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "set_mode",
+          "target_device": "plug-kitchen",
+          "params": {
+            "mode": "eco"
+          },
+          "confidence": 0.85,
+          "reasoning_hash": "16dcaeb1d23d89bfc8e055233bffb7840e1936ecbada7694ebcd4251aae28539",
+          "signature": "339d1cd050f54c52e5b7d8e9210db311f7a90268301f5a2b99500e803a12a60e9f6eecc6673c24276672098a8a3f65c1131e4d0d542ec395e84aa8559f33fa0e",
+          "tx_type": "agent_action",
+          "timestamp": 1772328971.6815987
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "9119fe57aa24d4b51ee3a42a0cc17a68b9770a727aadf55acd7845af5e1966b610762d42eaa6f7aa4532bb5610f1ff7e3e823f91c530a157ee42597caeecbe0a",
+          "tx_type": "agent_action",
+          "timestamp": 1772328971.6815987
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 24,
+      "hash": "0012612b9c8fe373c7f090e137ca82ad6cd69f09b7af6f94d689c5daddf3bee5",
+      "previous_hash": "00974b30f44277eab96bb2d4bb2811f8890f72a0b25f7b8dee80eaa4ea8d32f6",
+      "nonce": 566,
+      "timestamp": 1772329175.4727004,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "f00fcf2f0f6a4636ac51d76214c194a30f4e1b5d8c426820601ba2c6df4e78d1",
+          "signature": "cefa64bcad6619594daa835b765f2096ed85a09ed2be8e33780c215dd29f637bb095727763a02997c13b47930e85fc93c50a67d29b77f1a276955442b138fc00",
+          "tx_type": "agent_action",
+          "timestamp": 1772329091.6092951
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "412356e4bc3dd3d52886fdf150149fa3494059a70a633b435ab545987ffc56f4650a1c90737c72fce7d0d6cc50e1e18fc4140f4fe43765318d85b08bbdc40604",
+          "tx_type": "agent_action",
+          "timestamp": 1772329063.777039
+        },
+        {
+          "agent_id": "energy-agent-005",
+          "action": "turn_off",
+          "target_device": "plug-kitchen",
+          "params": {},
+          "confidence": 0.75,
+          "reasoning_hash": "bfe5de8714a54f91e86c55680230a6b2ccf16e31d6d94b69b64b0b374e9c1a3c",
+          "signature": "a05e230aaed864b36cc9470cc712f4d5d08070e207f5999800375919c34f689db1acd70d344ffa0507b894ee51db6816bdcbd4daee5c9f537ffdc98aa7f3d902",
+          "tx_type": "agent_action",
+          "timestamp": 1772329124.3582249
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "109f82d0c110e1ba67bc00edd6fe39aecec915c53af905627e55c9481ff681b4300ca2de16ff41ecd057b210f961198310ed359c2abc47c056543a2d8797ef0b",
+          "tx_type": "agent_action",
+          "timestamp": 1772329063.777039
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "f1d5fcfd6af58a8dd2ac9740b67a88c4e5194553b06bd4901eb56ab6734a4875813564c266ec8aed868f537288de6bc7e43d74ad4f64703d78883e969d3a8807",
+          "tx_type": "agent_action",
+          "timestamp": 1772329063.777039
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "bf81c6be3c80a3414e0e57ff25ea5842c544e920e22e439ba5fe3758e704c90b",
+          "signature": "9a866b75fd901ca3fb5d044bd8e9f16e48cdf1bc3aff6c3b9550ad9323d6468272e961e989296ba66b10c22ed47d06a98789809104201970f26e4c6f6667e209",
+          "tx_type": "agent_action",
+          "timestamp": 1772329139.966374
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "783a98418704233b0fe5df88a9d91fb19df8d7f61d71d803fd7ec0b25a72a0a33a2a2362323c9563ad313a02afce455bec6ab081cba36a2caddb5b34b938a103",
+          "tx_type": "agent_action",
+          "timestamp": 1772329063.777039
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "d9bfe0aeadf1909a3d4eac42c6833fae6f4a5b7e066454a7f639c9a12349bb5a507e294cd242546b532ed6dab6f87121bc920ea2b0560afba7e4ce062a6dba09",
+          "tx_type": "agent_action",
+          "timestamp": 1772329063.777039
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "b3b26c55745a74760ce012da76654debeb80fe8ef791aeeb0244f6c26730872dee946ffaa561283e2b77d9aa7f7056145a8d81de77ec731be780839fe210ed06",
+          "tx_type": "agent_action",
+          "timestamp": 1772329063.777039
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 25,
+      "hash": "00e56dbecd715499ceacc7c07c0508b08fe3a8ee062e890532240e254231e129",
+      "previous_hash": "0012612b9c8fe373c7f090e137ca82ad6cd69f09b7af6f94d689c5daddf3bee5",
+      "nonce": 70,
+      "timestamp": 1772329263.4704585,
+      "transactions": [
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "a8cd435db24195d77a632ca8bd53ea8e33007d1681c62362723a1d2c754ed887669cbfa6f736171cef680a7070263ee043df6cc198175b5485a7797ff007ea06",
+          "tx_type": "agent_action",
+          "timestamp": 1772329180.6733243
+        },
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "344e438577b47063e96a80d83e4dd9591f0a3023a022a9c1ca38f39ebc8426dd",
+          "signature": "685445a0de7bba300dc530a9966c16fdc6a0603b3ad831bf4977e3e5fa08f7b60b842167d2061d8a733278411af09c142627fc510ea2bd48433030d216b01003",
+          "tx_type": "agent_action",
+          "timestamp": 1772329207.431496
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "69b06dbc65f15c192bc5035613e268b0c5d58b98e07a45caf68195bc7381498d47d48c932e54fad0b0517c45eab6a394b9fffbf56aebaca79d34ad4bdd7f4905",
+          "tx_type": "agent_action",
+          "timestamp": 1772329180.6733243
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "50c712b96d5b90cbedfab0450c368ad47c43b999468a056a68bd250d46cbc28d",
+          "signature": "3fc54da59f6ee05a6e309a1ab5da66fd711010149904b7f5aca0879b710add6d08e5bb08039e7266f3461c2ea8aa74e22bbdddf17802747293d077e8d4e7bd09",
+          "tx_type": "agent_action",
+          "timestamp": 1772329241.8532321
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "952bc8364167e121e1aa3712bb184b051b27ef1002d4584f5406045bd737203fb45c2ac5d21c2582635a150fb083f54648defe79989431eb428fc4d4fd7a390c",
+          "tx_type": "agent_action",
+          "timestamp": 1772329180.6723244
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "00b78766fd7167b8c23623f311c329135e6b9c61614a831708b50c41ab7b29e22a70283a989ce5719b437c125fea99f9298097ddcdc31e9b76f571f6a38b4503",
+          "tx_type": "agent_action",
+          "timestamp": 1772329180.6733243
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "4f8be11aee450f4368e30b5318c07dab9a9a403f266f5c946c322b5f4b45a40aa0dcf2cf009c3d206f9ebb8eefd5186eeb38d067cf914d16dfa883c39a98e00c",
+          "tx_type": "agent_action",
+          "timestamp": 1772329180.6733243
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "86b84deb60dde295841002a51bac0e5e3c32637d950319cfa3d725b6bac0a8adf3736d84102378f9006e5f479d63d61b5329a6e26500f025f4a46b03d90ecb0a",
+          "tx_type": "agent_action",
+          "timestamp": 1772329180.6733243
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 26,
+      "hash": "00d699165849c32145812e8e997e600e0e2a4d3af751c57626831b7afad12ea7",
+      "previous_hash": "00e56dbecd715499ceacc7c07c0508b08fe3a8ee062e890532240e254231e129",
+      "nonce": 235,
+      "timestamp": 1772329357.019527,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "0552b9aabe58356b099037d0037cdd6cf087a8d1eca16f17aafe1463112f283b",
+          "signature": "7ff003e99328c5e7b3d358979322cdb83b12a17105e3a686ac68ed8761a7bd4d3370d84cef63440cfab4dc125bd2ffeb59b90f05e5a86381dc5ff16336bd8307",
+          "tx_type": "agent_action",
+          "timestamp": 1772329292.2521298
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "4a63f28416284d45ace791c14002f22e685ee63b9f5bfc24021df614669454654c69a7bd0e366e24d1902937172cc38cf3ed5dd9660de119e18163c7924f730a",
+          "tx_type": "agent_action",
+          "timestamp": 1772329268.6827507
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "e34a0af0f3a9a6b579a8c8adcbfe7fdbc557d5b1bca11dc14afdb0ff409a25856f5bf67b56446663a1290e7033f9ee60f2f1cec570b410bdb10b8f1b1294cb0d",
+          "tx_type": "agent_action",
+          "timestamp": 1772329268.6827507
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "8c2dc2767548a5977d2d44370603d67247d8af802f7677234612ff7303c0ba64",
+          "signature": "27c4546f49768c1b94cb3b36d73298a556b2cdb7232642fe9bc6d4134d7bc65855ea149f2dee4b02b575be7eff3e6f1dc797f33ee8988651537d81c9784fca03",
+          "tx_type": "agent_action",
+          "timestamp": 1772329332.0138934
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "53a5407c4e49d5fb7733eb7e0acd8ddf9701036141486e9f54c3f9ae7f382371dbb8a672df546c9aa7be3c07ed2d99113a7d85e6fc59c5bb5b71acd6e5972a0d",
+          "tx_type": "agent_action",
+          "timestamp": 1772329268.6827507
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "d4787b577209574238b345c21f31d6ad8d7809615a7d6fb0a51027a02e7498545cedca7ab96d023b618ccba3689395e87e114426e3bc1bde875767009d26ff08",
+          "tx_type": "agent_action",
+          "timestamp": 1772329268.6827507
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "ca0905a99511e36c05e68aa08147c35588296f4e77c9cfda0b7f2b61036eed09c6edb6a7fc3ef40d3f99434f039d27fba3a0d68ee12c596ecbfa179627dbbf0a",
+          "tx_type": "agent_action",
+          "timestamp": 1772329268.6827507
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "6dba12aa76d604e84cab0bf0d7351396404b4f895408071ee151dc4017e8c16cc815cf57cafe46af648b4f516faeae973a7524003a6d5f765bd7217a7201420f",
+          "tx_type": "agent_action",
+          "timestamp": 1772329268.6827507
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 27,
+      "hash": "001a22ce7ef030a8d8959f2edf5d62091638fb928abdf48255d771ad3ca1c4f4",
+      "previous_hash": "00d699165849c32145812e8e997e600e0e2a4d3af751c57626831b7afad12ea7",
+      "nonce": 374,
+      "timestamp": 1772329443.330468,
+      "transactions": [
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "08284680d7c9f49350aa7bd8995220275764cb2c5c0d4631993ac772442bd9e3",
+          "signature": "fb812c02e65740a969b321b496d3b0e177aae3c266913e8a616e9ef6bf6423496955b6a4306b422d79bcdc317370599f5d47cacf4a6813befbbbd00a75976c07",
+          "tx_type": "agent_action",
+          "timestamp": 1772329393.752166
+        },
+        {
+          "agent_id": "energy-agent-005",
+          "action": "turn_off",
+          "target_device": "plug-kitchen",
+          "params": {},
+          "confidence": 0.8,
+          "reasoning_hash": "6466177e781f7cea79f7a3457429c4549b545f0bf45ba40b6ae42a5e485df1d2",
+          "signature": "5483ecc42bb688c91624dd6d9b8e85a7569bfeec8221ee1d0f9717c15c95cd83b9c26a3b6da8c2f8e85d16d58c483fdd79c9f4671b54ad5552d0869676a71208",
+          "tx_type": "agent_action",
+          "timestamp": 1772329410.6064205
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "7c88b65657fe967f7f7a854ce536d091ee6a95df3ebbc4cbc36a1f4202fc6eaca26f2d9970fc69aa917ca79bfc4c4383cd5ad702eb7d687be3c23cfe25ce9e0f",
+          "tx_type": "agent_action",
+          "timestamp": 1772329362.2120988
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "608dbd792e63a04d1014cdcee2b779b880a531b62bcc101cdb402c4c0dc3f8e5",
+          "signature": "2156087e8af315387b58319f4ff5dffc703030ade376eda6f0104ca42cdc767b6784befa46073f7da0cb2554be23e529af6c77b26b73d2921ff32e995595fe01",
+          "tx_type": "agent_action",
+          "timestamp": 1772329432.462326
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "d87ea7367ddabc6c7fadece3edb4083b987065487cff430c63ae3744b1244aa2c1e9db94e58a9a4ef5b2d727e2c246d0379028cc238c98e91774544033c7c701",
+          "tx_type": "agent_action",
+          "timestamp": 1772329362.2120988
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "12b5a9377dd7a4bad8867813e6c3a13282b2fb5e86a86062e51ca20a593758783105390a9d960e9786b4efc65d8c6a22a188093347a90ec982d152b9872f5e0f",
+          "tx_type": "agent_action",
+          "timestamp": 1772329362.2120988
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "9109e2d0d0c1f0a436debd06d147c919b7022098092f0e5b40146ce3a7cc5f1698040b520c19fcdc2b8b24358504379995839f1730666bd7b4e97e02491bf606",
+          "tx_type": "agent_action",
+          "timestamp": 1772329362.2120988
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "2058b72cd2613920c1779c4021d9b0548e150719b15640565db916ee080e32f409e1983fe427c415494affd3367b436908c3a709735d956b44417bd7a874640a",
+          "tx_type": "agent_action",
+          "timestamp": 1772329362.2120988
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "0bcdf544d2faac1057363ccd98b4f02cdc1641dcd02d62e38902eca668590936112eedcc9d6e8779f02b48655512a7651455555c80b17bdf60b11747cab50202",
+          "tx_type": "agent_action",
+          "timestamp": 1772329362.2120988
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 28,
+      "hash": "002bf03122adfca17b307716b74605da12e3c30372d8e83f113f709e30444c86",
+      "previous_hash": "001a22ce7ef030a8d8959f2edf5d62091638fb928abdf48255d771ad3ca1c4f4",
+      "nonce": 636,
+      "timestamp": 1772329515.9185123,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "f2c17a7e007018051b2375c19e61d3cb0e827a449fe61152b01225bef3421d05",
+          "signature": "bfebdb213396d50415ce1834f2d74e79b0e143199cf6b8d25d01bb0989679aad5bedebd753cd6cd6518ad4cbd39d7ac61a9bfb7c9eb4fa478ee3502b9508c403",
+          "tx_type": "agent_action",
+          "timestamp": 1772329471.0855515
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "45c415674fcfbc7c9f1fd44c984bba14acbd49c8fc88bce36f7ff7f899dcdc71c3ef57e1bab09775f1be65ef1e0c8a71c8af2477529c8dd3f2b8751a7d2cdd04",
+          "tx_type": "agent_action",
+          "timestamp": 1772329448.5481675
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "b0999a3853b124ecca9a1b1913595cf58e8f07680433080f43fdf3e4c15cf5a6",
+          "signature": "9d3e528b82526f32d29aec95f1b08a2c47915fcfb1c65ac194ec4d481625c9002815f450172637773519c78035d72f769840a090d7163f94e5b314cc0231c708",
+          "tx_type": "agent_action",
+          "timestamp": 1772329507.064937
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "ac7f3f677c70d2e7edf5dfdd41f82e08ae5d66bd69c791a2210f954d186e571615a0a77cf16c46fedf9287d8ab1d9a5cda268f39dff4bf10cfd12819ef483c05",
+          "tx_type": "agent_action",
+          "timestamp": 1772329448.5481675
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "1813be893d153b17925a6eb91c67e22733c889e9a241df29f294c738ba8abddad8429c782fc100ae05885ead1887148f65bfe300c054e5fb753386da44294a00",
+          "tx_type": "agent_action",
+          "timestamp": 1772329448.5481675
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "fe075a184533c7bbde7da03ea68546c8912446ef98559680c43060699789c8aa8a69977f7b8cd11e55ad78ed96586d1a1d68764d7b7c941bcd7d464bf9be8208",
+          "tx_type": "agent_action",
+          "timestamp": 1772329448.5481675
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "41262cdf54cf24535aea716435e9155045d2483598ea48dab8f70373978772454b0130ac3ccb2cc05ec80078a1921786cc30ed36b433684829589db3bc4c350e",
+          "tx_type": "agent_action",
+          "timestamp": 1772329448.5481675
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "e1aafa8ef351ac0e05534fbf643e301401d6919c3a9c75dfd707cc64f3f5088daf28491f8ef0a31541c1b1d0275c4c6bf1c59320d6779bd84a4dc75df127210f",
+          "tx_type": "agent_action",
+          "timestamp": 1772329448.5481675
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 29,
+      "hash": "00bf9fd99dc81563502637d2bda3c05e4dc916494cf97d7516d1689d41f15fae",
+      "previous_hash": "002bf03122adfca17b307716b74605da12e3c30372d8e83f113f709e30444c86",
+      "nonce": 228,
+      "timestamp": 1772329616.4250078,
+      "transactions": [
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "0021d923da787b90fdd8d3e3377b0d864d61677a396393e7c58247b3ae620ff05cced256c60be3f82266345e555e8a8adfafa936ae886e4131f9e8a59c913b07",
+          "tx_type": "agent_action",
+          "timestamp": 1772329521.102139
+        },
+        {
+          "agent_id": "privacy-agent-004",
+          "action": "stop_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "995be028312eb6224aa54f4320f37d932a24a4bd15ad1b42dddc196e0b8ed8c2",
+          "signature": "cf2b96d63b5750f42a1f0e4409add38e7f089c178d56dd351e1589f9f9ba75ef620ad591f65f0bfb13f0da490ff91505558e5aa60db60d1349dbdf5126dfe806",
+          "tx_type": "agent_action",
+          "timestamp": 1772329555.1087685
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "c13cb9ec2d182ebab105e87a4d42a6a757ed3cb8a6be0ae5932faae5ddb466d8ef08c77cbaee283e49340d1224ecaf44774bd65f6d14be928817174eb233f70c",
+          "tx_type": "agent_action",
+          "timestamp": 1772329521.102139
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "06bf9321dedb7d8efceff039f4ef095e5fbe7e221b5f8df94e234496cfbc229d",
+          "signature": "7b1d12168bad56ba1cb3b9979ef1cb00414c6dfd57d513ad26dc7fff01b26c6e89d61a3b8ce0dc3771d51ef7742f87928737c0d4324d295f04f2a17d4924cc04",
+          "tx_type": "agent_action",
+          "timestamp": 1772329586.6696374
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "e7771ef9c892b4ad900283c48a27f895ea4aabe639fbdda0a4d9e05c3accfcf8537ebb562ed2b85b7c75d697f462650e5703ed3a7cb5a6d8f0d926a9f3eae40b",
+          "tx_type": "agent_action",
+          "timestamp": 1772329521.102139
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "4be483ea099c7b55c093b1f7dc25260e61f66e03de41fe261159b5a033ab24d93b2583a585ee39fb05e01818664af08ee30499b9acbdbc3d43f0ee1e47af8205",
+          "tx_type": "agent_action",
+          "timestamp": 1772329521.102139
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "d12ea298025a24821e08cad0f9fa9da2c2d3249aceb84e7bee78a0afaa758b511d47e43deac9201a38b00ab71b0f13b91042ace1b3e1e85f6c85821d19865e01",
+          "tx_type": "agent_action",
+          "timestamp": 1772329521.102139
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "5d6b947d90e5bd1d0d1aaf9661e16dff6192a588d9e8d0ec0e76ab428cc1876bd767378b6ccde1d205256ca4c389c508d9b526d3b6e60ff4152160117d2f9906",
+          "tx_type": "agent_action",
+          "timestamp": 1772329521.102139
+        }
+      ],
+      "difficulty_used": 2
+    },
+    {
+      "index": 30,
+      "hash": "003f8693ef82f736313819fb9591d54bbeca4cda6a527a19c7a9dea65dc5cd50",
+      "previous_hash": "00bf9fd99dc81563502637d2bda3c05e4dc916494cf97d7516d1689d41f15fae",
+      "nonce": 466,
+      "timestamp": 1772329685.0632925,
+      "transactions": [
+        {
+          "agent_id": "security-agent-003",
+          "action": "start_recording",
+          "target_device": "cam-lr",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "0ca885c34c754a695d0057ce7f8a4fbd67f4d2b12b3124dd67d35b0e1afe0987",
+          "signature": "a60959b529fbbec8788226ec0ab38c19a4610cb1186397045fc215489e8112db471d2289c003680e0669837f03f7195f9d060ad1d264a2cc575a3aa068bcc303",
+          "tx_type": "agent_action",
+          "timestamp": 1772329638.1813555
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "hvac-main",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "20fbd2b3ba4183ba969a426b9b04baed9ce778ed80421b8c6c8c0d886ef23382a01c5a090ddcd7816c3fef0a9e0e7e18719977e3cf4c8a6e58e8eaec76867405",
+          "tx_type": "agent_action",
+          "timestamp": 1772329621.5868933
+        },
+        {
+          "agent_id": "maintenance-agent-007",
+          "action": "report_status",
+          "target_device": "appliance-fridge",
+          "params": {},
+          "confidence": 1.0,
+          "reasoning_hash": "f810b5504682ca7111e7939d09192c7153fcb85144690ba5f8a95487e0ba47df",
+          "signature": "0057acb21e06372a06b7e136ad22810481e7af5f458e0eef898369ec8f6de43681e3142ee05f9986c356102bec05b231ea748f728ebf63342f22a53cfdf6220d",
+          "tx_type": "agent_action",
+          "timestamp": 1772329673.446757
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "thermo-lr",
+          "params": {},
+          "confidence": 0.9,
+          "reasoning_hash": "3696a6e79febf99ea63c7f3fa7e03402d783021a50f92045edf3bfdf349c5f05",
+          "signature": "a9f10583634ce6c8776c0269341d608605904dd775429168bfd5c8dbee82580033179701216ab51f5ff839eae6fc8b4eafaa4c33557fa8e6d22a781148338d0d",
+          "tx_type": "agent_action",
+          "timestamp": 1772329621.5868933
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-lr",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "3af94f1391a4890ad6ad598dcb62eaca53b0848bb157b611fd3f72bf0dcb53b753b9ca6d483ca6ee16ad17bc938bf4a88ede672eea2cd55effdb5a814a69e303",
+          "tx_type": "agent_action",
+          "timestamp": 1772329621.5868933
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "light-br",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "f6b61468df0c5a7b2e05e6b74400e6226fdc64ae0e30d768afe58e6b52ca5806",
+          "signature": "2f3b289e038761d5bfb5ee4c48cddd2230d80f19cb34c64906cbc909740e1fbc4d093bbf66fb59004f37fcfb734fa7d9bd059923e32737ecb0eb0f201c86100a",
+          "tx_type": "agent_action",
+          "timestamp": 1772329621.5868933
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "motion-entrance",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "a7141aca9f4d7461dcb241e59ab32f6315fcc47e7f2c3c96d6cbe3538639cfc1",
+          "signature": "4ed993893a3058e30dad34297aefeacd0f5a7425049a848147f8dd999639b2e8c98f53e8b084a6f2aec2cac017b4e7da82b45369d432dcab3869945d4666780a",
+          "tx_type": "agent_action",
+          "timestamp": 1772329621.5868933
+        },
+        {
+          "agent_id": "anomaly-agent-009",
+          "action": "turn_off",
+          "target_device": "appliance-washer",
+          "params": {},
+          "confidence": 0.7,
+          "reasoning_hash": "4adb2bd2addec6d7e0ea412d8c28e188a3957a72d568e2934b9dbbdd48ebdc5c",
+          "signature": "390f542191c6271f640e5cfd5da5d7f0f69785195dbedb03b9de868479f4294141b87540905766984c7e4cb9e670c8fca71130eb9aee1e13eb92a600640efe07",
+          "tx_type": "agent_action",
+          "timestamp": 1772329621.5868933
+        }
+      ],
+      "difficulty_used": 2
+    }
+  ],
+  "rejected": [],
+  "registry": {
+    "safety-agent-001": "b5c970fea8c5b8bf30e99f8ce4a5cff1027f037b846a06b6a51829045bcb17aa",
+    "health-agent-002": "ae2da3db67e19399b2352cf2a296dee73e37cf2e3df4f2875a465b3e6c019dc5",
+    "security-agent-003": "d6197ba26e8a06fe6017cc26cf1241f5f652463fa4aeb47cfc3c0825a278fdfa",
+    "privacy-agent-004": "7dc30c2f93fdbb2570c9c0221a17cd8668c8d4eda8b2e66c435fd82b8080107b",
+    "energy-agent-005": "a8ec940e5851078dbfd73cffc494e3a97fa850a9d6868c2d2b4509ccc4985c40",
+    "climate-agent-006": "32f114351491c40ac815a731761ec652a90efc086fe1e9bc69a30d0b812ae073",
+    "maintenance-agent-007": "2734fbf1d91edc5b0d09869e5e646c11cd349befccee378670a9bfb465441b51",
+    "nlu-agent-008": "a02b184a5b529b9d069fd9f271da07b5ab41c73205daff4c3481be6ed2f61a21",
+    "anomaly-agent-009": "7302405af31504c699c6c962d9c70954338e22f152a3d0aeda6544a040c540d0",
+    "arbitration-agent-010": "46f91c569eb1f91ff1e3f7957a9b45a78f2e0088ab116ea07dff68e04b546545"
+  },
+  "permissions": {
+    "safety-agent-001": [
+      [
+        "appliance-washer",
+        "*"
+      ],
+      [
+        "smoke-kitchen",
+        "*"
+      ],
+      [
+        "gas-kitchen",
+        "*"
+      ],
+      [
+        "plug-lr",
+        "*"
+      ],
+      [
+        "hvac-main",
+        "*"
+      ],
+      [
+        "plug-kitchen",
+        "*"
+      ],
+      [
+        "light-lr",
+        "*"
+      ],
+      [
+        "appliance-fridge",
+        "*"
+      ],
+      [
+        "light-br",
+        "*"
+      ],
+      [
+        "motion-entrance",
+        "*"
+      ],
+      [
+        "motion-lr",
+        "*"
+      ],
+      [
+        "cam-lr",
+        "*"
+      ],
+      [
+        "thermo-lr",
+        "*"
+      ],
+      [
+        "lock-back",
+        "*"
+      ],
+      [
+        "cam-entrance",
+        "*"
+      ],
+      [
+        "lock-front",
+        "*"
+      ]
+    ],
+    "health-agent-002": [
+      [
+        "appliance-washer",
+        "*"
+      ],
+      [
+        "smoke-kitchen",
+        "*"
+      ],
+      [
+        "gas-kitchen",
+        "*"
+      ],
+      [
+        "plug-lr",
+        "*"
+      ],
+      [
+        "hvac-main",
+        "*"
+      ],
+      [
+        "plug-kitchen",
+        "*"
+      ],
+      [
+        "light-lr",
+        "*"
+      ],
+      [
+        "appliance-fridge",
+        "*"
+      ],
+      [
+        "light-br",
+        "*"
+      ],
+      [
+        "motion-entrance",
+        "*"
+      ],
+      [
+        "motion-lr",
+        "*"
+      ],
+      [
+        "cam-lr",
+        "*"
+      ],
+      [
+        "thermo-lr",
+        "*"
+      ],
+      [
+        "lock-back",
+        "*"
+      ],
+      [
+        "cam-entrance",
+        "*"
+      ],
+      [
+        "lock-front",
+        "*"
+      ]
+    ],
+    "security-agent-003": [
+      [
+        "appliance-washer",
+        "*"
+      ],
+      [
+        "smoke-kitchen",
+        "*"
+      ],
+      [
+        "gas-kitchen",
+        "*"
+      ],
+      [
+        "plug-lr",
+        "*"
+      ],
+      [
+        "hvac-main",
+        "*"
+      ],
+      [
+        "plug-kitchen",
+        "*"
+      ],
+      [
+        "light-lr",
+        "*"
+      ],
+      [
+        "appliance-fridge",
+        "*"
+      ],
+      [
+        "light-br",
+        "*"
+      ],
+      [
+        "motion-entrance",
+        "*"
+      ],
+      [
+        "motion-lr",
+        "*"
+      ],
+      [
+        "cam-lr",
+        "*"
+      ],
+      [
+        "thermo-lr",
+        "*"
+      ],
+      [
+        "lock-back",
+        "*"
+      ],
+      [
+        "cam-entrance",
+        "*"
+      ],
+      [
+        "lock-front",
+        "*"
+      ]
+    ],
+    "privacy-agent-004": [
+      [
+        "appliance-washer",
+        "*"
+      ],
+      [
+        "smoke-kitchen",
+        "*"
+      ],
+      [
+        "gas-kitchen",
+        "*"
+      ],
+      [
+        "plug-lr",
+        "*"
+      ],
+      [
+        "hvac-main",
+        "*"
+      ],
+      [
+        "plug-kitchen",
+        "*"
+      ],
+      [
+        "light-lr",
+        "*"
+      ],
+      [
+        "appliance-fridge",
+        "*"
+      ],
+      [
+        "light-br",
+        "*"
+      ],
+      [
+        "motion-entrance",
+        "*"
+      ],
+      [
+        "motion-lr",
+        "*"
+      ],
+      [
+        "cam-lr",
+        "*"
+      ],
+      [
+        "thermo-lr",
+        "*"
+      ],
+      [
+        "lock-back",
+        "*"
+      ],
+      [
+        "cam-entrance",
+        "*"
+      ],
+      [
+        "lock-front",
+        "*"
+      ]
+    ],
+    "energy-agent-005": [
+      [
+        "appliance-washer",
+        "*"
+      ],
+      [
+        "smoke-kitchen",
+        "*"
+      ],
+      [
+        "gas-kitchen",
+        "*"
+      ],
+      [
+        "plug-lr",
+        "*"
+      ],
+      [
+        "hvac-main",
+        "*"
+      ],
+      [
+        "plug-kitchen",
+        "*"
+      ],
+      [
+        "light-lr",
+        "*"
+      ],
+      [
+        "appliance-fridge",
+        "*"
+      ],
+      [
+        "light-br",
+        "*"
+      ],
+      [
+        "motion-entrance",
+        "*"
+      ],
+      [
+        "motion-lr",
+        "*"
+      ],
+      [
+        "cam-lr",
+        "*"
+      ],
+      [
+        "thermo-lr",
+        "*"
+      ],
+      [
+        "lock-back",
+        "*"
+      ],
+      [
+        "cam-entrance",
+        "*"
+      ],
+      [
+        "lock-front",
+        "*"
+      ]
+    ],
+    "climate-agent-006": [
+      [
+        "appliance-washer",
+        "*"
+      ],
+      [
+        "smoke-kitchen",
+        "*"
+      ],
+      [
+        "gas-kitchen",
+        "*"
+      ],
+      [
+        "plug-lr",
+        "*"
+      ],
+      [
+        "hvac-main",
+        "*"
+      ],
+      [
+        "plug-kitchen",
+        "*"
+      ],
+      [
+        "light-lr",
+        "*"
+      ],
+      [
+        "appliance-fridge",
+        "*"
+      ],
+      [
+        "light-br",
+        "*"
+      ],
+      [
+        "motion-entrance",
+        "*"
+      ],
+      [
+        "motion-lr",
+        "*"
+      ],
+      [
+        "cam-lr",
+        "*"
+      ],
+      [
+        "thermo-lr",
+        "*"
+      ],
+      [
+        "lock-back",
+        "*"
+      ],
+      [
+        "cam-entrance",
+        "*"
+      ],
+      [
+        "lock-front",
+        "*"
+      ]
+    ],
+    "maintenance-agent-007": [
+      [
+        "appliance-washer",
+        "*"
+      ],
+      [
+        "smoke-kitchen",
+        "*"
+      ],
+      [
+        "gas-kitchen",
+        "*"
+      ],
+      [
+        "plug-lr",
+        "*"
+      ],
+      [
+        "hvac-main",
+        "*"
+      ],
+      [
+        "plug-kitchen",
+        "*"
+      ],
+      [
+        "light-lr",
+        "*"
+      ],
+      [
+        "appliance-fridge",
+        "*"
+      ],
+      [
+        "light-br",
+        "*"
+      ],
+      [
+        "motion-entrance",
+        "*"
+      ],
+      [
+        "motion-lr",
+        "*"
+      ],
+      [
+        "cam-lr",
+        "*"
+      ],
+      [
+        "thermo-lr",
+        "*"
+      ],
+      [
+        "lock-back",
+        "*"
+      ],
+      [
+        "cam-entrance",
+        "*"
+      ],
+      [
+        "lock-front",
+        "*"
+      ]
+    ],
+    "nlu-agent-008": [
+      [
+        "appliance-washer",
+        "*"
+      ],
+      [
+        "smoke-kitchen",
+        "*"
+      ],
+      [
+        "gas-kitchen",
+        "*"
+      ],
+      [
+        "plug-lr",
+        "*"
+      ],
+      [
+        "hvac-main",
+        "*"
+      ],
+      [
+        "plug-kitchen",
+        "*"
+      ],
+      [
+        "light-lr",
+        "*"
+      ],
+      [
+        "appliance-fridge",
+        "*"
+      ],
+      [
+        "light-br",
+        "*"
+      ],
+      [
+        "motion-entrance",
+        "*"
+      ],
+      [
+        "motion-lr",
+        "*"
+      ],
+      [
+        "cam-lr",
+        "*"
+      ],
+      [
+        "thermo-lr",
+        "*"
+      ],
+      [
+        "lock-back",
+        "*"
+      ],
+      [
+        "cam-entrance",
+        "*"
+      ],
+      [
+        "lock-front",
+        "*"
+      ]
+    ],
+    "anomaly-agent-009": [
+      [
+        "appliance-washer",
+        "*"
+      ],
+      [
+        "smoke-kitchen",
+        "*"
+      ],
+      [
+        "gas-kitchen",
+        "*"
+      ],
+      [
+        "plug-lr",
+        "*"
+      ],
+      [
+        "hvac-main",
+        "*"
+      ],
+      [
+        "plug-kitchen",
+        "*"
+      ],
+      [
+        "light-lr",
+        "*"
+      ],
+      [
+        "appliance-fridge",
+        "*"
+      ],
+      [
+        "light-br",
+        "*"
+      ],
+      [
+        "motion-entrance",
+        "*"
+      ],
+      [
+        "motion-lr",
+        "*"
+      ],
+      [
+        "cam-lr",
+        "*"
+      ],
+      [
+        "thermo-lr",
+        "*"
+      ],
+      [
+        "lock-back",
+        "*"
+      ],
+      [
+        "cam-entrance",
+        "*"
+      ],
+      [
+        "lock-front",
+        "*"
+      ]
+    ],
+    "arbitration-agent-010": [
+      [
+        "appliance-washer",
+        "*"
+      ],
+      [
+        "smoke-kitchen",
+        "*"
+      ],
+      [
+        "gas-kitchen",
+        "*"
+      ],
+      [
+        "plug-lr",
+        "*"
+      ],
+      [
+        "hvac-main",
+        "*"
+      ],
+      [
+        "plug-kitchen",
+        "*"
+      ],
+      [
+        "light-lr",
+        "*"
+      ],
+      [
+        "appliance-fridge",
+        "*"
+      ],
+      [
+        "light-br",
+        "*"
+      ],
+      [
+        "motion-entrance",
+        "*"
+      ],
+      [
+        "motion-lr",
+        "*"
+      ],
+      [
+        "cam-lr",
+        "*"
+      ],
+      [
+        "thermo-lr",
+        "*"
+      ],
+      [
+        "lock-back",
+        "*"
+      ],
+      [
+        "cam-entrance",
+        "*"
+      ],
+      [
+        "lock-front",
+        "*"
+      ]
+    ]
+  },
+  "priorities": {
+    "safety-agent-001": 1.0,
+    "health-agent-002": 0.9,
+    "security-agent-003": 0.8,
+    "privacy-agent-004": 0.7,
+    "energy-agent-005": 0.6,
+    "climate-agent-006": 0.5,
+    "maintenance-agent-007": 0.4,
+    "nlu-agent-008": 0.85,
+    "anomaly-agent-009": 0.88,
+    "arbitration-agent-010": 0.95
+  },
+  "conflicts": []
+}

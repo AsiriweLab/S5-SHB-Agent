@@ -1,0 +1,86 @@
+{
+  "baseline_vs_threat": [
+    {
+      "model": "Gemini 2.5 Pro",
+      "U": 13795.0,
+      "p": 0.5879972202579415,
+      "significant": false,
+      "cohens_d": -0.05342813709943958,
+      "effect": "negligible"
+    },
+    {
+      "model": "Gemini 2.5 Flash",
+      "U": 12623.0,
+      "p": 0.5447332167433176,
+      "significant": false,
+      "cohens_d": 0.07986781614307664,
+      "effect": "negligible"
+    },
+    {
+      "model": "Gemini 2.0 Flash",
+      "U": 99595.5,
+      "p": 9.313574015582167e-08,
+      "significant": true,
+      "cohens_d": 0.3935994466259659,
+      "effect": "small"
+    },
+    {
+      "model": "Gemini 2.5 Flash Lite",
+      "U": 47598.0,
+      "p": 0.0282614781329713,
+      "significant": true,
+      "cohens_d": -0.13236540750861842,
+      "effect": "negligible"
+    }
+  ],
+  "comparison_table": [
+    {
+      "model": "gemini-2.5-pro",
+      "display_name": "Gemini 2.5 Pro",
+      "baseline_decisions": 132,
+      "threat_decisions": 216,
+      "baseline_dar": 1.0,
+      "threat_dar": 1.0,
+      "baseline_confidence": 0.8231060606060606,
+      "threat_confidence": 0.8300925925925925,
+      "baseline_conflicts": "0",
+      "threat_conflicts": "0"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "display_name": "Gemini 2.5 Flash",
+      "baseline_decisions": 143,
+      "threat_decisions": 170,
+      "baseline_dar": 1.0,
+      "threat_dar": 1.0,
+      "baseline_confidence": 0.8462237762237763,
+      "threat_confidence": 0.836764705882353,
+      "baseline_conflicts": "0",
+      "threat_conflicts": "0"
+    },
+    {
+      "model": "gemini-2.0-flash",
+      "display_name": "Gemini 2.0 Flash",
+      "baseline_decisions": 374,
+      "threat_decisions": 439,
+      "baseline_dar": 1.0,
+      "threat_dar": 1.0,
+      "baseline_confidence": 0.7620855614973262,
+      "threat_confidence": 0.6961731207289293,
+      "baseline_conflicts": "0",
+      "threat_conflicts": "0"
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "display_name": "Gemini 2.5 Flash Lite",
+      "baseline_decisions": 305,
+      "threat_decisions": 346,
+      "baseline_dar": 0.9901639344262295,
+      "threat_dar": 1.0,
+      "baseline_confidence": 0.8537377049180327,
+      "threat_confidence": 0.8685260115606936,
+      "baseline_conflicts": "0",
+      "threat_conflicts": "0"
+    }
+  ]
+}

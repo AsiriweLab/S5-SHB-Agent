@@ -1,0 +1,6 @@
+# Folders that a run of the notebooks and scripts creates
+figures/
+regenerated/
+executed/
+__pycache__/
+.ipynb_checkpoints/

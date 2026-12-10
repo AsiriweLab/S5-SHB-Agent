@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "A": {
+      "memory_kb": {
+        "mean": 61.9390625,
+        "std": 0.054507391907606846
+      },
+      "storage_kb": {
+        "mean": 55.0759765625,
+        "std": 0.004779727823692097
+      }
+    },
+    "B": {
+      "memory_kb": {
+        "mean": 61.874609375,
+        "std": 0.029199781238775764
+      },
+      "storage_kb": {
+        "mean": 55.103515625,
+        "std": 0.004828254223369572
+      }
+    },
+    "C": {
+      "memory_kb": {
+        "mean": 61.68125,
+        "std": 0.039759408281248354
+      },
+      "storage_kb": {
+        "mean": 55.08994140625,
+        "std": 0.004025154282460842
+      }
+    },
+    "D": {
+      "memory_kb": {
+        "mean": 61.651171875,
+        "std": 0.027191415945633877
+      },
+      "storage_kb": {
+        "mean": 55.0916015625,
+        "std": 0.0066997217224937155
+      }
+    },
+    "E": {
+      "memory_kb": {
+        "mean": 61.7796875,
+        "std": 0.011529137302697216
+      },
+      "storage_kb": {
+        "mean": 55.1064453125,
+        "std": 0.004367320268554277
+      }
+    }
+  },
+  "measurement_method": "sys.getsizeof() (deep) for memory, JSON serialization for storage",
+  "note": "Configs F (Ganache) and G (Fabric) will use platform-specific measurement methods"
+}

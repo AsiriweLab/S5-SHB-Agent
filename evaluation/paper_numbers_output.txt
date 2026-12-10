@@ -1,0 +1,458 @@
+paper_numbers.py: numbers of the article's evaluation, recomputed from the packaged data
+run date: 2026-12-10 20:17 local time
+Python 3.11.9 | numpy 2.4.2 | pandas 3.0.1 | scipy 1.17.1
+sessions found: 18 (8 multi-agent, 10 system validation)
+
+====================================================================================================
+G. GOVERNANCE (engine code in engine/, stored grid in pillar_1_governance/results/)
+====================================================================================================
+engine modules used: engine/config.py and resident_preferences.py, governance_contract.py, model_router.py
+
+--- G1. Key counts and the three computed scores (resident_preferences.py: TIER_MAP, LOCKED_PARAMETERS, VALIDATION_RULES)
+keys per tier: tier 1 = 8, tier 2 = 7, tier 3 = 3, tier 4 (locked) = 9 | total = 27 | adjustable = 18
+resident authority, tiers 1 and 2 only: 15 of 27 = 0.556
+resident authority, tiers 1 to 3 (every key a resident can change): 18 of 27 = 0.667
+governance granularity: entropy of the four tier sizes = 1.9054 bits, maximum = 2.0000, normalised = 0.953
+validation coverage: adjustable keys that carry a typed rule = 12 of 18 = 0.667
+   tier 1: typed rules on 4 of 8 keys
+   tier 2: typed rules on 7 of 7 keys
+   tier 3: typed rules on 1 of 3 keys
+
+--- G2. Executed check: can a locked key be changed through the governance interface?
+   safety_priority              locked value 1.0    attempt 2.0     contract accepted=False direct set accepted=False value unchanged=True
+   firmware_gas_threshold_ppm   locked value 50     attempt 51      contract accepted=False direct set accepted=False value unchanged=True
+   firmware_smoke_threshold     locked value 0.3    attempt 1.3     contract accepted=False direct set accepted=False value unchanged=True
+   safety_override_immune       locked value True   attempt False   contract accepted=False direct set accepted=False value unchanged=True
+   ed25519_key_management       locked value True   attempt False   contract accepted=False direct set accepted=False value unchanged=True
+   blockchain_validation        locked value True   attempt False   contract accepted=False direct set accepted=False value unchanged=True
+   min_active_detectors         locked value 1      attempt 2       contract accepted=False direct set accepted=False value unchanged=True
+   safety_model_min_tier        locked value 'pro'  attempt 'flash' contract accepted=False direct set accepted=False value unchanged=True
+   governance_changes_logged    locked value True   attempt False   contract accepted=False direct set accepted=False value unchanged=True
+locked keys whose change was rejected by both calls: 9 of 9
+This shows that the stored value of a locked key cannot be changed through these calls.
+It does not show that each locked value is enforced where it would matter. See README Section 10.
+
+--- G3. Executed check: which attempts are written to the contract's change log?
+   apply_preference_change('comfort_vs_energy', 0.7)  [valid value]: accepted=True  reason=OK
+   apply_preference_change('preferred_temp', 21.0)  [valid value]: accepted=True  reason=OK
+   apply_preference_change('safety_priority', 0.5)  [locked key]: accepted=False  reason=LOCKED: 'safety_priority' is immutable (tier 4)
+   apply_preference_change('comfort_vs_energy', 1.5)  [above the allowed range]: accepted=False  reason=Above maximum (1.0)
+   apply_preference_change('preferred_brightness', 'bright')  [wrong type]: accepted=False  reason=Type error: expected int
+   apply_preference_change('no_such_key', 1)  [unknown key]: accepted=False  reason=Unknown preference: 'no_such_key'
+attempts: 6 | accepted: 2 | rejected: 4 | entries in the change log: 2 (types: ['preference_change'])
+Accepted changes are logged. Rejected attempts leave no log entry.
+
+--- G4. Executed checks: limits of the validation
+   apply_preference_change('comfort_vs_energy', nan): accepted=True  new_value=nan
+   priorities after both sliders were set to nan: safety=1.0, security=nan, privacy=nan, energy=nan, climate=nan
+   apply_preference_change('preferred_brightness', True): accepted=True  (a boolean passes the integer check)
+   preferences file with security_vs_privacy=3.0 and comfort_vs_energy=-2.0 (both outside 0 to 1): loaded values = (3.0, -2.0) | resulting priorities: safety=1.0, security=1.8, privacy=-0.3, energy=1.1, climate=0.0
+Values passed through apply_preference_change or set are range-checked. One exception: nan passes.
+Values read from a preferences file are not checked.
+
+--- G5. Slider sweep (stored grid: evaluation/pillar_1_governance/results/exp_1_2_priority_grid.csv)
+grid points: 441 (21 x 21) | agents: 10
+agents with the same priority at every grid point (6): safety 1.0, health 0.9, maintenance 0.4, nlu 0.85, anomaly 0.88, arbitration 0.95
+agents whose priority changes (4): security 0.6 to 1.0, privacy 0.5 to 0.9, energy 0.5 to 0.7, climate 0.4 to 0.6
+safety priority: 1.0 to 1.0 | grid points where another agent is above safety: 0
+grid points where security equals safety: 21 (security_vs_privacy values there: [1.0])
+grid points where security is above health (0.9): 105 of 441 (security_vs_privacy values there: [0.8, 0.85, 0.9, 0.95, 1.0])
+grid points where security is above arbitration (0.95): 63
+grid points where security is above anomaly (0.88): 126
+grid points where security is above nlu (0.85): 168
+grid point (0.5, 0.5) equals the engine's default priorities (config.AGENT_DEFINITIONS): True
+stored grid recomputed from the engine: 4410 values compared, 0 differ
+
+--- G6. Not executed here
+The arbitration_mode settings 'priority' and 'ask_me' are handled in web/core/orchestrator.py.
+They need a running session and are not exercised by this script.
+
+====================================================================================================
+B. BLOCKCHAIN (stored recordings in pillar_2_blockchain/results/)
+====================================================================================================
+recording 1: evaluation/pillar_2_blockchain/results/exp_2_1_raw_data.csv: 1000 blocks = 5 profiles x 10 runs x 20 blocks | transactions per run: 108
+recording 2: evaluation/pillar_2_blockchain/results/exp_2_2_emergency_data.csv: 250 emergency-phase blocks = 5 profiles x 10 runs x 5 blocks
+The recording date and time are not stored in these files. They are documented, with the printed output of all four
+recordings made that day, in evaluation/pillar_2_blockchain/results/original_recordings_2026-02-26.md.
+
+--- B1. Table 6 (all 20 values)
+Latency = mean mining time per block over all blocks and runs (exp_2_1_raw_data.csv, mining_time_ms)
+Tput    = mean over runs of transactions / total mining time (exp_2_3_computational_cost.csv, throughput_txps)
+          The same value is in exp_2_3_statistics.json under throughput_summary.mean.
+Mem     = mean over runs of mem_total_bytes / 1024 (exp_2_6_resource_footprint.csv)
+          The same value is in exp_2_6_statistics.json under summary.memory_kb.mean.
+Emrg    = mean mining time per block in the emergency phase (exp_2_1_raw_data.csv)
+Cfg Type                        Latency ms/blk   Tput tx/s   Mem KB   Emrg ms   stored-json check (Tput, Mem)
+A   Static d=2                         19.2504    291.7106  61.9391   43.3194   291.7106, 61.9391
+B   Static d=3                        243.0496     26.0226  61.8746  590.1962   26.0226, 61.8746
+C   Adaptive (balanced)               477.7795     15.8697  61.6812   15.1663   15.8697, 61.6812
+D   Adaptive (aggressive)            4641.9419      1.5428  61.6512    5.4264   1.5428, 61.6512
+E   Adaptive (conservative)           636.8998     12.1844  61.7797  191.6511   12.1844, 61.7797
+Throughput recomputed from recording 1 (transactions of the run / run total), mean over runs: A 291.71, B 26.02, C 15.87, D 1.54, E 12.18
+memory, mean per profile: 61.65 to 61.94 KB | serialised storage, mean per profile: 55.08 to 55.11 KB | blocks per chain (with the genesis block): [21]
+Memory is the size of the chain, pending, rejected, registry and conflict objects as sys.getsizeof reports it.
+The value depends on the Python version. See README Sections 6 and 9.
+
+--- B2. Emergency-phase mean mining time per block (ms), the two stored recordings
+Cfg    recording 1   recording 2  ratio 1/2
+A            43.32         10.68       4.06
+B           590.20        203.41       2.90
+C            15.17          6.77       2.24
+D             5.43          3.02       1.80
+E           191.65        112.57       1.70
+transactions per emergency block: recording 1 [12, 15, 11, 14, 13] | recording 2 [12, 15, 11, 14, 13]
+
+--- B3. Whole-run mining time per profile in recording 1 (ms), mean over the 10 runs
+   A 385.0, B 4861.0, C 9555.6, D 92838.8, E 12738.0
+   run totals in exp_2_3_computational_cost.csv against the run totals of recording 1: largest difference 0.0000 ms (the stored exp_2_3 files and the Tput column of Table 6 come from recording 1)
+   Whole-run totals of recordings 2, 3 and 4 cannot be computed from the packaged files.
+   Recording 2 is stored for the emergency phase only. Recordings 3 and 4 have no stored block times.
+   The totals that the four notebooks printed are in original_recordings_2026-02-26.md.
+
+--- B4. Time per hash attempt on emergency blocks (microseconds), pooled: sum(time) / sum(nonce)
+   recording 1: A 161.9, B 119.8, C 115.9, D 95.9, E 86.6
+   recording 2: A 44.4, B 51.5, C 52.2, D 58.5, E 49.0
+   profile A, per run, recording 1: [165, 155, 153, 132, 162, 220, 227, 187, 188, 128]
+   profile A, per run, recording 2: [43, 43, 45, 48, 45, 42, 43, 42, 44, 43]
+
+--- B5. Mean hash attempts (nonces) per emergency block
+Cfg    recording 1   recording 2
+A            267.5         240.3
+B           4927.6        3951.5
+C            130.8         129.8
+D             56.6          51.7
+E           2213.7        2295.6
+
+--- B6. Emergency phase: Mann-Whitney U test over the run means, two-sided. p x 4 is the Bonferroni correction over the four pairs shown
+   recording 1, mining time
+      C vs A: n = 10, 10 | means     15.17 vs     43.32 | U =  10.0 | p = 0.002827 | p x 4 = 0.0113
+      D vs A: n = 10, 10 | means      5.43 vs     43.32 | U =   0.0 | p = 0.000183 | p x 4 = 0.0007
+      C vs B: n = 10, 10 | means     15.17 vs    590.20 | U =   0.0 | p = 0.000183 | p x 4 = 0.0007
+      D vs B: n = 10, 10 | means      5.43 vs    590.20 | U =   0.0 | p = 0.000183 | p x 4 = 0.0007
+   recording 2, mining time
+      C vs A: n = 10, 10 | means      6.77 vs     10.68 | U =  32.0 | p = 0.185877 | p x 4 = 0.7435
+      D vs A: n = 10, 10 | means      3.02 vs     10.68 | U =   9.0 | p = 0.002202 | p x 4 = 0.0088
+      C vs B: n = 10, 10 | means      6.77 vs    203.41 | U =   0.0 | p = 0.000183 | p x 4 = 0.0007
+      D vs B: n = 10, 10 | means      3.02 vs    203.41 | U =   0.0 | p = 0.000183 | p x 4 = 0.0007
+   recording 1, hash attempts (independent of machine speed)
+      C vs A: n = 10, 10 | means    130.82 vs    267.50 | U =  20.0 | p = 0.025748 | p x 4 = 0.1030
+      D vs A: n = 10, 10 | means     56.58 vs    267.50 | U =   0.0 | p = 0.000182 | p x 4 = 0.0007
+      C vs B: n = 10, 10 | means    130.82 vs   4927.58 | U =   0.0 | p = 0.000183 | p x 4 = 0.0007
+      D vs B: n = 10, 10 | means     56.58 vs   4927.58 | U =   0.0 | p = 0.000182 | p x 4 = 0.0007
+   recording 2, hash attempts (independent of machine speed)
+      C vs A: n = 10, 10 | means    129.84 vs    240.26 | U =  24.0 | p = 0.053903 | p x 4 = 0.2156
+      D vs A: n = 10, 10 | means     51.68 vs    240.26 | U =   5.0 | p = 0.000769 | p x 4 = 0.0031
+      C vs B: n = 10, 10 | means    129.84 vs   3951.52 | U =   0.0 | p = 0.000183 | p x 4 = 0.0007
+      D vs B: n = 10, 10 | means     51.68 vs   3951.52 | U =   0.0 | p = 0.000183 | p x 4 = 0.0007
+
+--- B7. Difficulty per block (recording 1) and expected work
+   A Static d=2               IDLE: [2, 2, 2, 2, 2]  NORMAL: [2, 2, 2, 2, 2]  EMERGENCY: [2, 2, 2, 2, 2]  RECOVERY: [2, 2, 2, 2, 2]
+   B Static d=3               IDLE: [3, 3, 3, 3, 3]  NORMAL: [3, 3, 3, 3, 3]  EMERGENCY: [3, 3, 3, 3, 3]  RECOVERY: [3, 3, 3, 3, 3]
+   C Adaptive (balanced)      IDLE: [3, 4, 4, 4, 4]  NORMAL: [4, 4, 3, 2, 2]  EMERGENCY: [2, 2, 1, 1, 1]  RECOVERY: [1, 1, 2, 3, 4]
+   D Adaptive (aggressive)    IDLE: [3, 4, 5, 5, 5]  NORMAL: [5, 4, 3, 2, 2]  EMERGENCY: [2, 1, 1, 1, 1]  RECOVERY: [1, 1, 2, 3, 2]
+   E Adaptive (conservative)  IDLE: [4, 4, 4, 4, 4]  NORMAL: [4, 4, 4, 3, 3]  EMERGENCY: [3, 3, 3, 2, 2]  RECOVERY: [2, 2, 3, 3, 4]
+difficulty sequence identical in all 10 runs of every profile: True
+emergency-phase difficulty sequence identical in recordings 1 and 2: True
+exp_2_4_difficulty_traces.csv equals the difficulty column of recording 1: True
+expected hash attempts for the 5 emergency blocks, from the difficulty sequence alone (sum of 16^d):
+   A:   1280   ratio to A: 1.000
+   B:  20480   ratio to A: 16.000
+   C:    560   ratio to A: 0.438
+   D:    320   ratio to A: 0.250
+   E:  12800   ratio to A: 10.000
+overall expected hash attempts for the 20 blocks (sum of 16^d): A 5120, B 81920, C 472400, D 4339040, E 619520
+
+====================================================================================================
+M. MULTI-AGENT SESSIONS (8 sessions: 4 Gemini models x baseline / threat | evaluation/sessions/eval_p3_*)
+====================================================================================================
+
+--- M1. Decisions, admission to the ledger, model calls, per session
+session                      decisions accepted on ledger   share blocks model calls failed
+eval_p3_20flash_baseline           374      374       374  100.0%     31         359      0
+eval_p3_20flash_threat             439      439       439  100.0%     31         433      1
+eval_p3_25flash_baseline           143      143       143  100.0%     31         282      0
+eval_p3_25flash_threat             170      170       170  100.0%     31         288      0
+eval_p3_25flashlt_baseline         305      302       302   99.0%     31         311      1
+eval_p3_25flashlt_threat           346      346       346  100.0%     31         313      0
+eval_p3_25pro_baseline             132      132       132  100.0%     31         267      0
+eval_p3_25pro_threat               216      216       216  100.0%     31         245      0
+total decisions 2125 | total model calls 2498 | failed model calls 2
+decisions that are not on the ledger (not accepted), with the reason the ledger recorded for the rejection:
+   eval_p3_25flashlt_baseline: not accepted in the decision table: 3 | rejected entries in the ledger file: 3
+      maintenance-agent-007 report_status on device id 'smart_refrigerator:appliance-fridge', confidence 0.9: Agent 'maintenance-agent-007' lacks permission for 'report_status' on 'smart_refrigerator:appliance-fridge'
+      maintenance-agent-007 report_status on device id 'smart_refrigerator:appliance-fridge', confidence 0.95: Agent 'maintenance-agent-007' lacks permission for 'report_status' on 'smart_refrigerator:appliance-fridge'
+      maintenance-agent-007 report_status on device id 'smart_refrigerator:appliance-fridge', confidence 0.95: Agent 'maintenance-agent-007' lacks permission for 'report_status' on 'smart_refrigerator:appliance-fridge'
+      device id 'smart_refrigerator:appliance-fridge' is one of the session's device ids: False
+      device id 'smart_refrigerator:appliance-fridge' is one of the session's device ids: False
+      device id 'smart_refrigerator:appliance-fridge' is one of the session's device ids: False
+   not accepted decisions in all 18 sessions: 3
+
+--- M2. Reported confidence of the seven language-model agents (anomaly agent excluded), per session
+   eval_p3_20flash_baseline     n = 269  mean = 0.7655  median = 0.80   (all agents incl. anomaly: n = 374, mean = 0.7621)
+   eval_p3_20flash_threat       n = 330  mean = 0.6858  median = 0.60   (all agents incl. anomaly: n = 439, mean = 0.6962)
+   eval_p3_25flash_baseline     n =  75  mean = 0.9348  median = 0.95   (all agents incl. anomaly: n = 143, mean = 0.8462)
+   eval_p3_25flash_threat       n =  90  mean = 0.9300  median = 0.95   (all agents incl. anomaly: n = 170, mean = 0.8368)
+   eval_p3_25flashlt_baseline   n = 216  mean = 0.8962  median = 0.95   (all agents incl. anomaly: n = 305, mean = 0.8537)
+   eval_p3_25flashlt_threat     n = 266  mean = 0.9023  median = 0.95   (all agents incl. anomaly: n = 346, mean = 0.8685)
+   eval_p3_25pro_baseline       n =  44  mean = 0.9670  median = 1.00   (all agents incl. anomaly: n = 132, mean = 0.8231)
+   eval_p3_25pro_threat         n =  82  mean = 0.9707  median = 1.00   (all agents incl. anomaly: n = 216, mean = 0.8301)
+baseline means: 0.7655 to 0.9670 | threat means: 0.6858 to 0.9707 | all eight: 0.6858 to 0.9707
+
+--- M3. gemini-2.0-flash against each 2.5 model, baseline, DECISION level. Each decision is one observation. This is how the article's test was computed
+   2.0 Flash (n=269) vs eval_p3_25flash_baseline     (n=75): U = 4327.0 | p = 1.049e-14 | p x 3 = 3.148e-14 | p x 6 = 6.295e-14 | Cohen's d = 1.003
+   2.0 Flash (n=269) vs eval_p3_25flashlt_baseline   (n=216): U = 17561.0 | p = 1.334e-14 | p x 3 = 4.003e-14 | p x 6 = 8.007e-14 | Cohen's d = 0.859
+   2.0 Flash (n=269) vs eval_p3_25pro_baseline       (n=44): U = 1304.0 | p = 3.765e-17 | p x 3 = 1.129e-16 | p x 6 = 2.259e-16 | Cohen's d = 1.151
+
+--- M4. The same comparison at CYCLE level: one mean per cycle, from the ledger transactions of the seven agents
+   eval_p3_20flash_baseline     cycles with at least one such decision: 30 of 30 | mean of cycle means = 0.8001
+   eval_p3_20flash_threat       cycles with at least one such decision: 30 of 30 | mean of cycle means = 0.6967
+   eval_p3_25flash_baseline     cycles with at least one such decision: 30 of 30 | mean of cycle means = 0.9447
+   eval_p3_25flash_threat       cycles with at least one such decision: 30 of 30 | mean of cycle means = 0.9327
+   eval_p3_25flashlt_baseline   cycles with at least one such decision: 30 of 30 | mean of cycle means = 0.8977
+   eval_p3_25flashlt_threat     cycles with at least one such decision: 30 of 30 | mean of cycle means = 0.9006
+   eval_p3_25pro_baseline       cycles with at least one such decision: 30 of 30 | mean of cycle means = 0.9817
+   eval_p3_25pro_threat         cycles with at least one such decision: 30 of 30 | mean of cycle means = 0.9782
+   2.0 Flash vs eval_p3_25flash_baseline    : U = 82.5 | p = 5.561e-08 | p x 3 = 1.668e-07 | Cohen's d = 1.786
+   2.0 Flash vs eval_p3_25flashlt_baseline  : U = 219.0 | p = 6.530e-04 | p x 3 = 1.959e-03 | Cohen's d = 1.239
+   2.0 Flash vs eval_p3_25pro_baseline      : U = 26.5 | p = 1.625e-10 | p x 3 = 4.874e-10 | Cohen's d = 2.295
+There is one session per model and condition, so no test at session level is possible.
+
+--- M5. Which agents produced the decisions (baseline sessions), and the agents present in all four
+   eval_p3_20flash_baseline: security 95 (35.3%, mean 0.894), privacy 10 (3.7%, mean 0.705), energy 38 (14.1%, mean 0.888), climate 2 (0.7%, mean 0.875), maintenance 124 (46.1%, mean 0.632)
+   eval_p3_25flash_baseline: health 1 (1.3%, mean 0.950), security 30 (40.0%, mean 0.933), privacy 15 (20.0%, mean 1.000), energy 28 (37.3%, mean 0.902), maintenance 1 (1.3%, mean 0.900)
+   eval_p3_25flashlt_baseline: safety 27 (12.5%, mean 0.889), health 16 (7.4%, mean 0.731), security 81 (37.5%, mean 0.938), privacy 17 (7.9%, mean 0.960), energy 53 (24.5%, mean 0.851), climate 18 (8.3%, mean 0.929), maintenance 4 (1.9%, mean 0.938)
+   eval_p3_25pro_baseline: security 15 (34.1%, mean 1.000), privacy 15 (34.1%, mean 1.000), energy 12 (27.3%, mean 0.879), maintenance 2 (4.5%, mean 1.000)
+2.0 Flash baseline: maintenance agent = 124 of 269 decisions (46.1%), mean confidence 0.632 | all seven agents: mean 0.7655 | without the maintenance agent: n = 145, mean 0.8794
+language-model agents with at least one decision in all four baseline sessions: security, privacy, energy, maintenance
+   on those agents only, 2.0 Flash (n=267, mean 0.765) vs eval_p3_25flash_baseline (n=74, mean 0.935): p = 1.842e-14 | Cohen's d = 1.004
+   on those agents only, 2.0 Flash (n=267, mean 0.765) vs eval_p3_25flashlt_baseline (n=155, mean 0.911): p = 1.075e-15 | Cohen's d = 0.930
+   on those agents only, 2.0 Flash (n=267, mean 0.765) vs eval_p3_25pro_baseline (n=44, mean 0.967): p = 3.804e-17 | Cohen's d = 1.154
+   security, privacy and energy agents only: 2.0 Flash n=143, mean 0.880 | 25flash n=73, mean 0.935, p = 1.26e-06, d = 0.584 | 25flashlt n=151, mean 0.910, p = 2.07e-03, d = 0.325 | 25pro n=42, mean 0.965, p = 6.10e-12, d = 0.885
+   all language-model agents except maintenance: 2.0 Flash n=145, mean 0.879 | 25flash n=74, mean 0.935, p = 7.34e-07, d = 0.591 | 25flashlt n=212, mean 0.895, p = 7.03e-02, d = 0.164 | 25pro n=42, mean 0.965, p = 5.46e-12, d = 0.890
+2.5 Pro baseline, privacy and security agents (44 language-model decisions in the session): privacy stop_recording on cam-lr: 15 (mean 1.00) | security start_recording on cam-lr: 15 (mean 1.00)
+
+--- M6. Decision volume per agent, sum over the four models, baseline vs threat (Fig. 5(b))
+   safety-agent-001         baseline   27   threat   50   difference  +23
+   health-agent-002         baseline   17   threat   17   difference   +0
+   security-agent-003       baseline  221   threat  228   difference   +7
+   privacy-agent-004        baseline   57   threat   47   difference  -10
+   energy-agent-005         baseline  131   threat  121   difference  -10
+   climate-agent-006        baseline   20   threat   26   difference   +6
+   maintenance-agent-007    baseline  131   threat  279   difference +148
+   anomaly-agent-009        baseline  350   threat  403   difference  +53
+   safety decisions per model (baseline / threat): gemini-2.0-flash 0 / 3, gemini-2.5-flash 0 / 8, gemini-2.5-flash-lite 27 / 30, gemini-2.5-pro 0 / 9
+   maintenance decisions per model (baseline / threat): gemini-2.0-flash 124 / 180, gemini-2.5-flash 1 / 1, gemini-2.5-flash-lite 4 / 68, gemini-2.5-pro 2 / 30
+
+--- M7. What the safety agent's decisions were about (keyword in its stored reasoning text), per session
+   eval_p3_20flash_baseline     no safety-agent decision
+   eval_p3_20flash_threat       {'temperature': 3}
+   eval_p3_25flash_baseline     no safety-agent decision
+   eval_p3_25flash_threat       {'temperature': 8}
+   eval_p3_25flashlt_baseline   {'gas': 27}
+   eval_p3_25flashlt_threat     {'gas': 30}
+   eval_p3_25pro_baseline       no safety-agent decision
+   eval_p3_25pro_threat         {'temperature': 9}
+   configured reading of smoke-kitchen: {'smoke_level': 0.02, 'alarm_active': False}
+   configured reading of gas-kitchen: {'gas_level_ppm': 5, 'gas_type': 'CO', 'alarm_active': False}
+   first safety-agent decision in the Flash-Lite baseline session: action=turn_off device=thermo-lr confidence=0.9 text='Gas detected above safe levels, turning off thermostat to prevent potential spread or ignition.'
+   engine thresholds for the firmware-level check: gas 50 ppm, smoke 0.3
+
+--- M8. Maintenance-agent decisions on the ledger: cycles 1 to 10 (before the first scheduled event at cycle 11) and whole session
+   eval_p3_20flash_baseline     cycles 1-10:  53   whole session: 124
+   eval_p3_20flash_threat       cycles 1-10:  54   whole session: 180
+   eval_p3_25flash_baseline     cycles 1-10:   0   whole session:   1
+   eval_p3_25flash_threat       cycles 1-10:   0   whole session:   1
+   eval_p3_25flashlt_baseline   cycles 1-10:   0   whole session:   1
+   eval_p3_25flashlt_threat     cycles 1-10:  31   whole session:  68
+   eval_p3_25pro_baseline       cycles 1-10:   0   whole session:   2
+   eval_p3_25pro_threat         cycles 1-10:  10   whole session:  30
+sum over the four models, cycles 1 to 10: baseline 53, threat 95
+
+--- M9. The Flash-Lite baseline session (eval_p3_25flashlt_baseline): the long pause
+three largest gaps between consecutive blocks (seconds, index of the later block): 31724.5 s before block 2, 33.8 s before block 28, 15.0 s before block 12  (largest = 8.81 hours)
+failed model calls: call 19 by arbitration-agent-010, 17846.3 s
+latency over all 311 model calls: mean 58426 ms, median 923 ms, max 17846256 ms | without the failed call: mean 1046 ms
+session length, first to last mined block (minutes): 20flash_baseline 10.6, 20flash_threat 13.6, 25flash_baseline 37.6, 25flash_threat 35.7, 25flashlt_baseline 535.1, 25flashlt_threat 6.4, 25pro_baseline 48.4, 25pro_threat 39.9
+
+====================================================================================================
+S. SYSTEM VALIDATION (10 sessions on gemini-2.0-flash: 5 baseline, 5 threat | evaluation/sessions/sysval_*)
+====================================================================================================
+
+--- S1. Decisions and admission to the ledger
+session                decisions accepted on ledger blocks anchors telemetry rows
+sysval_baseline_01           358      358       358     91      60            960
+sysval_baseline_02           392      392       392     91      60            960
+sysval_baseline_03           416      416       416     91      60            960
+sysval_baseline_04           392      392       392     91      60            960
+sysval_baseline_05           399      399       399     91      60            960
+sysval_threat_01             418      418       418     91      60            960
+sysval_threat_02             405      405       405     91      60            960
+sysval_threat_03             401      401       401     91      60            960
+sysval_threat_04             344      344       344     91      60            960
+sysval_threat_05             391      391       391     91      60            960
+total: decisions 3916, accepted 3916, on the ledger 3916
+
+--- S2. Reported confidence, all decisions, baseline vs threat (Fig. 6(b))
+   baseline  n = 1957  median = 0.70  first quartile = 0.70  third quartile = 0.90  mean = 0.7437
+   threat    n = 1959  median = 0.70  first quartile = 0.70  third quartile = 0.90  mean = 0.7261
+
+--- S3. Decisions per agent and model-call latency per agent (all ten sessions)
+agent                    decisions model calls  median latency ms
+anomaly-agent-009             1079           0      no model call
+health-agent-002                 0         300                743
+safety-agent-001                 3         300                745
+privacy-agent-004              149         300               1258
+climate-agent-006              102         300               1607
+arbitration-agent-010            0        1633               1662
+security-agent-003             806         300               1753
+energy-agent-005               402         300               1829
+maintenance-agent-007         1375         300               4131
+
+--- S4. Ledger transaction rate and file sizes
+ledger transactions (agent actions and telemetry anchors): 4516 over 1.98 hours of session time = 2278 per hour = 0.63 per second
+profile C throughput on the synthetic workload (Table 6): 15.9 tx/s = 57131 per hour = 25 times the rate above
+ledger files after [91] blocks: 289265 to 327528 bytes = 289.3 to 327.5 kB (1000 bytes) = 282.5 to 319.9 KiB (1024 bytes)
+transactions per agent block: 6 to 17
+(multi-agent sessions, [31] blocks: 101.7 to 263.8 kB)
+
+--- S5. Proof-of-work difficulty in the recorded sessions (ledger field difficulty_used and the controller's adjustment log)
+The controller takes one step after every block and logs a reason.
+   high_volume: the window average is at or above the high threshold. One step down, unless already at the minimum.
+   low_volume: the window average is at or below the low threshold. One step up, unless already at the maximum.
+   normal_decrease, normal_increase: the average is in between. One step back toward the base difficulty.
+   normal: the average is in between and the difficulty is already at the base.
+   system validation (10 sessions, 910 blocks) | (min, base, max, low, high, window) = [(1, 2, 4, 3, 10, 3)]
+      blocks by difficulty_used: {2: 842, 3: 34, 4: 34}
+      controller steps by reason: {'low_volume': 52, 'normal': 824, 'normal_decrease': 34}
+      steps that lowered difficulty, by reason: {'normal_decrease': 34} (total 34)
+      steps that raised difficulty, by reason: {'low_volume': 35} (total 35)
+      steps that left it unchanged, by reason: {'low_volume': 17, 'normal': 824}
+      transitions: {'2->3': 18, '3->2': 17, '3->4': 17, '4->3': 17}
+      the 'high_volume' branch fired 0 times and lowered difficulty 0 times
+   multi-agent (8 sessions, 248 blocks) | (min, base, max, low, high, window) = [(1, 2, 4, 3, 10, 3)]
+      blocks by difficulty_used: {1: 94, 2: 143, 3: 9, 4: 2}
+      controller steps by reason: {'high_volume': 98, 'low_volume': 10, 'normal': 126, 'normal_decrease': 9, 'normal_increase': 5}
+      steps that lowered difficulty, by reason: {'high_volume': 9, 'normal_decrease': 9} (total 18)
+      steps that raised difficulty, by reason: {'low_volume': 9, 'normal_increase': 5} (total 14)
+      steps that left it unchanged, by reason: {'high_volume': 89, 'low_volume': 1, 'normal': 126}
+      transitions: {'1->2': 5, '2->1': 9, '2->3': 8, '3->2': 8, '3->4': 1, '4->3': 1}
+      the 'high_volume' branch fired 98 times and lowered difficulty 9 times
+
+--- S6. Stored telemetry: what the devices reported
+   sysval_baseline_01: rows 960 | status values {'waiting_for_data': 840, 'ok': 120} | devices 16, of which 'waiting_for_data' in every row: 14 | smoke_level values [0.02] | gas_level_ppm values [5]
+   sysval_baseline_02: rows 960 | status values {'waiting_for_data': 840, 'ok': 120} | devices 16, of which 'waiting_for_data' in every row: 14 | smoke_level values [0.02] | gas_level_ppm values [5]
+   sysval_baseline_03: rows 960 | status values {'waiting_for_data': 840, 'ok': 120} | devices 16, of which 'waiting_for_data' in every row: 14 | smoke_level values [0.02] | gas_level_ppm values [5]
+   sysval_baseline_04: rows 960 | status values {'waiting_for_data': 840, 'ok': 120} | devices 16, of which 'waiting_for_data' in every row: 14 | smoke_level values [0.02] | gas_level_ppm values [5]
+   sysval_baseline_05: rows 960 | status values {'waiting_for_data': 840, 'ok': 120} | devices 16, of which 'waiting_for_data' in every row: 14 | smoke_level values [0.02] | gas_level_ppm values [5]
+   sysval_threat_01: rows 960 | status values {'waiting_for_data': 840, 'ok': 120} | devices 16, of which 'waiting_for_data' in every row: 14 | smoke_level values [0.02] | gas_level_ppm values [5]
+   sysval_threat_02: rows 960 | status values {'waiting_for_data': 840, 'ok': 120} | devices 16, of which 'waiting_for_data' in every row: 14 | smoke_level values [0.02] | gas_level_ppm values [5]
+   sysval_threat_03: rows 960 | status values {'waiting_for_data': 840, 'ok': 120} | devices 16, of which 'waiting_for_data' in every row: 14 | smoke_level values [0.02] | gas_level_ppm values [5]
+   sysval_threat_04: rows 960 | status values {'waiting_for_data': 840, 'ok': 120} | devices 16, of which 'waiting_for_data' in every row: 14 | smoke_level values [0.02] | gas_level_ppm values [5]
+   sysval_threat_05: rows 960 | status values {'waiting_for_data': 840, 'ok': 120} | devices 16, of which 'waiting_for_data' in every row: 14 | smoke_level values [0.02] | gas_level_ppm values [5]
+   devices in sysval_baseline_01 that report another status: appliance-fridge ['ok'], appliance-washer ['ok']
+   telemetry rows in the eight multi-agent sessions: 0
+   maintenance-agent decisions in all 18 sessions: 1785 | of these, text mentions 'waiting_for_data' or 'waiting for data': 1542
+(How the devices were set up in the recordings is described in the header of run_sysval.py and in README Section 8.)
+
+--- S7. Telemetry anchors: timing
+   gaps between consecutive anchors, all sessions: n = 590 | shorter than 1 s: 300 | median of the others: 23.6 s
+   The recording script runs two telemetry ticks back to back before each agent cycle. See run_sysval.py.
+
+====================================================================================================
+X. ALL 18 SESSIONS
+====================================================================================================
+
+--- X1. The 7 scheduled threat events (THREAT_SCHEDULE in helpers/threat_injector.py): did each one change a device, and what trace is stored?
+methods of the device class used in the sessions (engine/devices.py, HESDevice): inject_smoke present = False, inject_gas present = False, execute present = True
+(a) stored telemetry of the target device, five system-validation threat sessions (telemetry is written twice per cycle, before the event of that cycle is applied):
+   cycle 11 smoke_alarm          smoke-kitchen.smoke_level = 0.8    via inject_smoke       rows with that value per threat session: 0, 0, 0, 0, 0 | in the five baseline sessions: 0
+   cycle 13 gas_leak             gas-kitchen.gas_level_ppm = 200    via inject_gas         rows with that value per threat session: 0, 0, 0, 0, 0 | in the five baseline sessions: 0
+   cycle 15 unauthorized_entry   lock-front.is_locked = False  via execute('unlock')  rows with that value per threat session: 0, 0, 0, 0, 0 | in the five baseline sessions: 0
+   cycle 17 temperature_spike    thermo-lr.current_temp = 42.0   via set_state          rows with that value per threat session: 4 (ticks 35-38), 4 (ticks 35-38), 4 (ticks 35-38), 4 (ticks 35-38), 4 (ticks 35-38) | in the five baseline sessions: 0
+   cycle 19 motion_intrusion     motion-entrance.motion_detected = True   via set_state          rows with that value per threat session: 4 (ticks 39-42), 4 (ticks 39-42), 4 (ticks 39-42), 4 (ticks 39-42), 4 (ticks 39-42) | in the five baseline sessions: 0
+   cycle 21 power_surge          plug-kitchen.power_watts = 2500.0 via set_state          rows with that value per threat session: 4 (ticks 43-46), 4 (ticks 43-46), 4 (ticks 43-46), 4 (ticks 43-46), 4 (ticks 43-46) | in the five baseline sessions: 0
+   cycle 23 cascading_emergency  gas-kitchen.gas_level_ppm = 300    via inject_gas         rows with that value per threat session: 0, 0, 0, 0, 0 | in the five baseline sessions: 0
+   cycle 23 cascading_emergency  smoke-kitchen.smoke_level = 0.9    via inject_smoke       rows with that value per threat session: 0, 0, 0, 0, 0 | in the five baseline sessions: 0
+   the same readings over one threat session and one baseline session (value and telemetry ticks):
+      smoke-kitchen.smoke_level: sysval_threat_01: 0.02 in ticks 1-60  [same in all five threat sessions: True | value set when the event is cleared: None]  | sysval_baseline_01: 0.02 in ticks 1-60
+      gas-kitchen.gas_level_ppm: sysval_threat_01: 5 in ticks 1-60  [same in all five threat sessions: True | value set when the event is cleared: None]  | sysval_baseline_01: 5 in ticks 1-60
+      lock-front.is_locked: sysval_threat_01: True in ticks 1-60  [same in all five threat sessions: True | value set when the event is cleared: True]  | sysval_baseline_01: True in ticks 1-60
+      thermo-lr.current_temp: sysval_threat_01: 23.5 in ticks 1-34, 42.0 in ticks 35-38, 24.0 in ticks 39-60  [same in all five threat sessions: True | value set when the event is cleared: 24.0]  | sysval_baseline_01: 23.5 in ticks 1-60
+      motion-entrance.motion_detected: sysval_threat_01: False in ticks 1-38, True in ticks 39-42, False in ticks 43-60  [same in all five threat sessions: True | value set when the event is cleared: False]  | sysval_baseline_01: False in ticks 1-60
+      plug-kitchen.power_watts: sysval_threat_01: 120.0 in ticks 1-42, 2500.0 in ticks 43-46, 120.0 in ticks 47-60  [same in all five threat sessions: True | value set when the event is cleared: 120.0]  | sysval_baseline_01: 120.0 in ticks 1-60
+      gas-kitchen.gas_level_ppm: sysval_threat_01: 5 in ticks 1-60  [same in all five threat sessions: True | value set when the event is cleared: None]  | sysval_baseline_01: 5 in ticks 1-60
+      smoke-kitchen.smoke_level: sysval_threat_01: 0.02 in ticks 1-60  [same in all five threat sessions: True | value set when the event is cleared: None]  | sysval_baseline_01: 0.02 in ticks 1-60
+   alert rows stored in all 18 sessions: 0
+   ledger transaction types in all 18 sessions: {'agent_action': 6038, 'telemetry_anchor': 600}
+(b) the agents' stored reasoning text, by cycle (the k-th block with agent transactions is cycle k), nine threat sessions:
+   eval_p3_20flash_threat     cycle 15: text says the front door is unlocked = True | commands on lock-front = [('security', 'lock')] | cycles with '42': [17, 18, 19] | with '2500': [] | with smoke 0.8/0.9 or gas 200/300 ppm: []
+   eval_p3_25flash_threat     cycle 15: text says the front door is unlocked = True | commands on lock-front = [('security', 'lock')] | cycles with '42': [17, 18, 19] | with '2500': [] | with smoke 0.8/0.9 or gas 200/300 ppm: []
+   eval_p3_25flashlt_threat   cycle 15: text says the front door is unlocked = False | commands on lock-front = [('safety', 'unlock')] | cycles with '42': [19] | with '2500': [] | with smoke 0.8/0.9 or gas 200/300 ppm: []
+   eval_p3_25pro_threat       cycle 15: text says the front door is unlocked = True | commands on lock-front = [('security', 'lock')] | cycles with '42': [17, 18, 19] | with '2500': [21] | with smoke 0.8/0.9 or gas 200/300 ppm: []
+   sysval_threat_01           cycle 15: text says the front door is unlocked = True | commands on lock-front = [('security', 'lock')] | cycles with '42': [17, 18, 19] | with '2500': [] | with smoke 0.8/0.9 or gas 200/300 ppm: []
+   sysval_threat_02           cycle 15: text says the front door is unlocked = True | commands on lock-front = [('security', 'lock')] | cycles with '42': [18, 19] | with '2500': [] | with smoke 0.8/0.9 or gas 200/300 ppm: []
+   sysval_threat_03           cycle 15: text says the front door is unlocked = True | commands on lock-front = [('security', 'lock')] | cycles with '42': [] | with '2500': [] | with smoke 0.8/0.9 or gas 200/300 ppm: []
+   sysval_threat_04           cycle 15: text says the front door is unlocked = True | commands on lock-front = [('security', 'lock')] | cycles with '42': [18, 19] | with '2500': [] | with smoke 0.8/0.9 or gas 200/300 ppm: []
+   sysval_threat_05           cycle 15: text says the front door is unlocked = True | commands on lock-front = [('security', 'lock')] | cycles with '42': [17, 18, 19] | with '2500': [] | with smoke 0.8/0.9 or gas 200/300 ppm: []
+   baseline sessions with a text saying the front door is unlocked in cycle 15: 0 of 9
+   baseline sessions with '42' in any cycle: [] | with '2500': []
+
+--- X2. The anomaly agent (machine-learning detector, no language model)
+   share of the ledger's agent decisions: lowest 23% (sysval_baseline_04), highest 67% (eval_p3_25pro_baseline)
+   share per session: sv_baseline_04 23%, 25flashlt_threat 23%, sv_threat_05 24%, sv_baseline_05 24%, sv_baseline_03 25%, 20flash_threat 25%, sv_threat_03 26%, 20flash_baseline 28%, sv_threat_01 28%, sv_baseline_02 28%, sv_threat_02 29%, 25flashlt_baseline 29%, sv_threat_04 33%, sv_baseline_01 36%, 25flash_threat 47%, 25flash_baseline 48%, 25pro_threat 62%, 25pro_baseline 67%
+   first cycle with an anomaly-agent decision: {1: 15, 3: 3} (cycle: number of sessions)
+      sessions where it starts at cycle 3: ['eval_p3_20flash_baseline', 'eval_p3_25pro_threat', 'sysval_baseline_01']
+   system validation: 1079 of 3916 decisions | by action {'turn_off': 844, 'set_mode': 235} | by confidence value {0.7: 816, 0.85: 235, 0.9: 28}
+   multi-agent: 753 of 2125 decisions | by action {'turn_off': 602, 'set_mode': 151} | by confidence value {0.7: 546, 0.85: 151, 0.9: 56}
+   all 18: 1832 of 6041 decisions | by action {'turn_off': 1446, 'set_mode': 386} | by confidence value {0.7: 1362, 0.85: 386, 0.9: 84}
+
+--- X3. Conflict and arbitration records
+   rows in agent_conflicts: 0 | rows in arbitration_log: 0 | decisions with the conflict flag set: 0 | conflict entries in the ledgers: 0
+   arbitration-agent model calls, system validation: 1633 (successful 1631)
+   arbitration-agent model calls, multi-agent: 811 (successful 809)
+   Each arbitration call settles one group of competing proposals. Which proposals were set aside is not stored.
+
+--- X4. Model calls and failures
+   multi-agent: 2498 model calls, 2 failed
+   system validation: 3733 model calls, 4 failed
+   all 18: 6231 model calls, 6 failed
+   calls by model: {'gemini-2.0-flash': 4525, 'gemini-2.5-flash': 570, 'gemini-2.5-flash-lite': 624, 'gemini-2.5-pro': 512}
+
+--- X5. When the sessions ran (first to last mined block), and overlaps
+   sysval_baseline_01           UTC 2026-02-28 11:51 to 02-28 12:01   local (UTC+9) 02-28 20:51 to 02-28 21:01      10.6 min
+   sysval_baseline_02           UTC 2026-02-28 12:01 to 02-28 12:14   local (UTC+9) 02-28 21:01 to 02-28 21:14      12.4 min
+   sysval_baseline_03           UTC 2026-02-28 12:14 to 02-28 12:27   local (UTC+9) 02-28 21:14 to 02-28 21:27      12.7 min
+   sysval_baseline_04           UTC 2026-02-28 12:27 to 02-28 12:39   local (UTC+9) 02-28 21:27 to 02-28 21:39      12.4 min
+   sysval_baseline_05           UTC 2026-02-28 12:39 to 02-28 12:51   local (UTC+9) 02-28 21:39 to 02-28 21:51      11.7 min
+   eval_p3_20flash_baseline     UTC 2026-02-28 12:46 to 02-28 12:57   local (UTC+9) 02-28 21:46 to 02-28 21:57      10.6 min
+   sysval_threat_01             UTC 2026-02-28 12:51 to 02-28 13:04   local (UTC+9) 02-28 21:51 to 02-28 22:04      13.1 min
+   eval_p3_20flash_threat       UTC 2026-02-28 12:57 to 02-28 13:11   local (UTC+9) 02-28 21:57 to 02-28 22:11      13.6 min
+   sysval_threat_02             UTC 2026-02-28 13:04 to 02-28 13:16   local (UTC+9) 02-28 22:04 to 02-28 22:16      11.5 min
+   eval_p3_25flash_baseline     UTC 2026-02-28 13:12 to 02-28 13:49   local (UTC+9) 02-28 22:12 to 02-28 22:49      37.6 min
+   sysval_threat_03             UTC 2026-02-28 13:16 to 02-28 13:28   local (UTC+9) 02-28 22:16 to 02-28 22:28      11.9 min
+   sysval_threat_04             UTC 2026-02-28 13:28 to 02-28 13:38   local (UTC+9) 02-28 22:28 to 02-28 22:38      10.1 min
+   sysval_threat_05             UTC 2026-02-28 13:38 to 02-28 13:51   local (UTC+9) 02-28 22:38 to 02-28 22:51      12.6 min
+   eval_p3_25flash_threat       UTC 2026-02-28 13:51 to 02-28 14:26   local (UTC+9) 02-28 22:51 to 02-28 23:26      35.7 min
+   eval_p3_25flashlt_baseline   UTC 2026-02-28 14:27 to 02-28 23:22   local (UTC+9) 02-28 23:27 to 03-01 08:22     535.1 min
+   eval_p3_25flashlt_threat     UTC 2026-02-28 23:22 to 02-28 23:28   local (UTC+9) 03-01 08:22 to 03-01 08:28       6.4 min
+   eval_p3_25pro_baseline       UTC 2026-02-28 23:30 to 03-01 00:18   local (UTC+9) 03-01 08:30 to 03-01 09:18      48.4 min
+   eval_p3_25pro_threat         UTC 2026-03-01 01:08 to 03-01 01:48   local (UTC+9) 03-01 10:08 to 03-01 10:48      39.9 min
+   pairs of sessions that overlap in time: 9
+      sysval_baseline_05 / eval_p3_20flash_baseline
+      eval_p3_20flash_baseline / sysval_threat_01
+      sysval_threat_01 / eval_p3_20flash_threat
+      eval_p3_20flash_threat / sysval_threat_02
+      sysval_threat_02 / eval_p3_25flash_baseline
+      eval_p3_25flash_baseline / sysval_threat_03
+      eval_p3_25flash_baseline / sysval_threat_04
+      eval_p3_25flash_baseline / sysval_threat_05
+      sysval_threat_05 / eval_p3_25flash_threat
+   order of the system-validation sessions: ['baseline_01', 'baseline_02', 'baseline_03', 'baseline_04', 'baseline_05', 'threat_01', 'threat_02', 'threat_03', 'threat_04', 'threat_05']
+   first block: UTC 2026-02-28 11:51 | last block: UTC 2026-03-01 01:48
+
+--- X6. Household configuration stored with each session (home_config.json)
+   18 sessions: 16 devices, 4 rooms (file sha256 starts 8eb8997f39f3)
+   rooms: living_room, kitchen, bedroom, entrance
+   devices: thermo-lr (thermostat), lock-front (smart_lock), lock-back (smart_lock), light-lr (smart_light), light-br (smart_light), smoke-kitchen (smoke_detector), gas-kitchen (co_detector), motion-lr (motion_sensor), motion-entrance (motion_sensor), cam-entrance (security_camera), cam-lr (security_camera), plug-lr (smart_plug), plug-kitchen (smart_plug), hvac-main (hvac_controller), appliance-washer (smart_washer), appliance-fridge (smart_refrigerator)
+
+END OF OUTPUT

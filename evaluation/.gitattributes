@@ -1,0 +1,3 @@
+# Git must not convert line endings in this folder.
+# SHA256SUMS.txt then matches on every platform.
+* -text
